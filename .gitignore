@@ -1,5 +1,6 @@
 _opam/
 _build/
+.jj/
 */input.txt
 dev-tools.locks/
 .vscode/
