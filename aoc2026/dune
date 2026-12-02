@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (public_name aoc2026)
+ (libraries all eio_main utils))

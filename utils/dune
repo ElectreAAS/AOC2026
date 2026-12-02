@@ -1,0 +1,14 @@
+(library
+ (name utils)
+ (modules utils)
+ (libraries eio mtime.clock.os))
+
+(library
+ (name extensions)
+ (modules extensions)
+ (libraries notty-community notty-community.unix))
+
+(library
+ (name all)
+ (modules all)
+ (libraries day0 day1 eio))

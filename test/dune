@@ -1,0 +1,3 @@
+(test
+ (name main)
+ (libraries alcotest all eio_main extensions utils))
