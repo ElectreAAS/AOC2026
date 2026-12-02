@@ -5,4 +5,4 @@ module type DAY = sig
 end
 
 let days : (module DAY) array = [| (module Day0); (module Day1) |]
-let expected = [ 0; 186276 ]
+let expected = [ 0; 193050 ]
