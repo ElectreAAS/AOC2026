@@ -11,4 +11,4 @@
 (library
  (name all)
  (modules all)
- (libraries day0 day1 eio))
+ (libraries day0 day1 day2 eio))
