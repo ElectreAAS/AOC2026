@@ -1,63 +1,32 @@
-type square = (int * int) * int
-(** (x,y) coordinates of the top-left vertex + size. *)
+type square = { top_left : int * int; right_top : int * int }
+(** [top_left] is the top-most, then left-most.
 
-type data = square list array array
-(** For each cell, a list of squares it can belong to. *)
+    [right_top] is the right-most first, then top-most. *)
 
-let possibles (x, y) size : square list =
-  let rec aux l len =
-    if len = size then l
+(** Given a [square], derive the other 2 vertices. *)
+let vertices_of { top_left; right_top } =
+  let x1, y1 = top_left and x2, y2 = right_top in
+  let dx = x2 - x1 in
+  let dy = y2 - y1 in
+  ((x2 - dy, y2 + dx), (x1 - dy, y1 + dx))
+
+(** All the squares where [x, y] is the [top_left]. *)
+let possible_squares (x, y) size : square list =
+  let rec aux acc dx dy =
+    if
+      (* too far right *)
+      x + dx >= size
+      (* too far bottom *) || y + dx + dy >= size
+      ||
+      (* too far left *)
+      x - dy < 0
+    then if dx = 1 then acc else aux acc 1 (dy + 1)
     else
-      let top_left =
-        if x - len > 0 && y - len > 0 then Some ((x - len - 1, y - len - 1), len)
-        else None
-      in
-      let top_right =
-        if x + len + 1 < size && y - len > 0 then Some ((x, y - len - 1), len)
-        else None
-      in
-      let bot_left =
-        if x - len > 0 && y + len + 1 < size then Some ((x - len - 1, y), len)
-        else None
-      in
-      let bot_right =
-        if x + len + 1 < size && y + len + 1 < size then Some ((x, y), len)
-        else None
-      in
-      let this =
-        List.filter_map Fun.id [ top_left; top_right; bot_left; bot_right ]
-      in
-      aux (this @ l) (len + 1)
+      aux
+        ({ top_left = (x, y); right_top = (x + dx, y + dy) } :: acc)
+        (dx + 1) dy
   in
-  aux [] 0
-
-let vertices_of ((x, y), size) =
-  [ (x, y); (x + size + 1, y); (x, y + size + 1); (x + size + 1, y + size + 1) ]
-
-let sweep data bin =
-  let size = Array.length data in
-  let rec aux x y =
-    if x = size then aux 0 (y + 1)
-    else if y = size then ()
-    else if bin.(x).(y) then aux (x + 1) y
-    else
-      let squares = data.(x).(y) in
-      data.(x).(y) <- [];
-      List.iter
-        (fun sq ->
-          let vertices = vertices_of sq in
-          List.iter
-            (fun (a, b) ->
-              let get = data.(a).(b) in
-              data.(a).(b) <- List.filter (fun sq' -> sq <> sq') get)
-            vertices)
-        squares;
-      aux (x + 1) y
-  in
-  aux 0 0
-
-let init size : data =
-  Array.init_matrix size size (fun x y -> possibles (x, y) size)
+  aux [] 1 0
 
 let parse input_buffer =
   let first_line = Eio.Buf_read.line input_buffer in
@@ -68,18 +37,35 @@ let parse input_buffer =
     (fun y line ->
       String.iteri (fun x c -> if c = '#' then bin.(x).(y) <- true) line)
     lines;
-  (init size, bin)
+  bin
 
-let count data =
-  let count =
-    Array.fold_left
-      (fun acc arr ->
-        Array.fold_left (fun acc' cell -> acc' + List.length cell) acc arr)
-      0 data
+(** Check if all the vertices of [sq] are present in [bin].
+
+    Assumes [sq] is possible = not out of bounds. *)
+let check sq bin =
+  (* no need to check top_left, we are only here if it is true. *)
+  let { top_left = _; right_top = x1, y1 } = sq in
+  let (x2, y2), (x3, y3) = vertices_of sq in
+  bin.(x1).(y1) && bin.(x2).(y2) && bin.(x3).(y3)
+
+let count_squares bin =
+  let size = Array.length bin in
+  let rec aux count (x, y) =
+    if x = size - 1 then aux count (0, y + 1)
+    else if y = size - 1 then count
+    else
+      let squares =
+        if bin.(x).(y) then
+          let possibles = possible_squares (x, y) size in
+          List.fold_left
+            (fun acc sq -> if check sq bin then acc + 1 else acc)
+            0 possibles
+        else 0
+      in
+      aux (count + squares) (x + 1, y)
   in
-  count / 4
+  aux 0 (0, 0)
 
 let day _display _pool input_buffer =
-  let data, bin = parse input_buffer in
-  sweep data bin;
-  count data
+  let bin = parse input_buffer in
+  count_squares bin

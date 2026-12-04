@@ -7,4 +7,4 @@ end
 let days : (module DAY) array =
   [| (module Day0); (module Day1); (module Day2); (module Day3) |]
 
-let expected = [ 0; 193050; 103; 30 ]
+let expected = [ 0; 193050; 103; 5 ]
