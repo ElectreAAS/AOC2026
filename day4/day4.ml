@@ -58,4 +58,5 @@ let barcode line =
 
 let day _display _pool input_buffer =
   let seq = Eio.Buf_read.lines input_buffer in
-  Seq.fold_left (fun acc line -> acc + barcode (parse_line line)) 0 seq
+  let full_line = String.concat "" (List.of_seq seq) in
+  barcode (parse_line full_line)
