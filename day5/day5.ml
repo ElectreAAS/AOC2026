@@ -39,31 +39,39 @@ let exec_one instr state =
   | Octal -> int_of_string (Printf.sprintf "%o" state)
   | Backspace -> state / 10
 
+let exec_throttled instr state =
+  let res = exec_one instr state in
+  if res > 9999 then state else res
+
 module IntSet = Set.Make (struct
   type t = int
 
   let compare = compare
 end)
 
-let try_all instrs =
+let infinite_layers instrs =
   let nb_instrs = Array.length instrs in
-  let rec layer ~prev ~acc i =
+  let rec all_instrs acc i =
     if i = nb_instrs then acc
     else
       let acc' =
         IntSet.fold
-          (fun state a -> IntSet.add (exec_one instrs.(i) state) a)
-          prev acc
+          (fun state a ->
+            let res = exec_throttled instrs.(i) state in
+            IntSet.add res a)
+          acc acc
       in
-      layer ~prev ~acc:acc' (i + 1)
+      all_instrs acc' (i + 1)
   in
-  let l0 = IntSet.singleton 0 in
-  let l1 = layer ~prev:l0 ~acc:IntSet.empty 0 in
-  let l2 = layer ~prev:l1 ~acc:IntSet.empty 0 in
-  let l3 = layer ~prev:l2 ~acc:IntSet.empty 0 in
-  IntSet.fold ( + ) l3 0
+  let rec layerize previous_layer =
+    let next_layer = all_instrs previous_layer 0 in
+    if IntSet.cardinal previous_layer = IntSet.cardinal next_layer then
+      IntSet.fold ( + ) next_layer 0
+    else layerize next_layer
+  in
+  layerize (IntSet.singleton 0)
 
 let day _display _pool input_buffer =
   let line = Eio.Buf_read.line input_buffer in
   let instrs = parse_all line in
-  try_all instrs
+  infinite_layers instrs
