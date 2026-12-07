@@ -17,5 +17,5 @@ let day _display _pool input_buffer =
     IntMap.bindings occurences
     |> List.sort (fun (_, n1) (_, n2) -> Int.compare n1 n2)
   with
-  | (t1, _) :: (t2, _) :: (t3, _) :: _ -> t1 * t2 * t3
+  | (t1, _) :: (t2, _) :: (t3, _) :: _ -> string_of_int (t1 * t2 * t3)
   | _ -> failwith "There should be at least three IDs in the list."

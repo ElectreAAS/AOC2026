@@ -48,6 +48,13 @@ let day display _pool input_buffer =
   if display then
     Printf.printf "Map of size %d, grid_size is %d\n%!" (IntMap.cardinal map)
       grid_size;
+  let t1, t2, t3, final =
+    if grid_size = 2 then ((11, 20), (10, 22), (12, 20), 7)
+    else ((47, 30), (29, 59), (56, 35), 2026)
+  in
+  if display then
+    Printf.printf "Targets are (%d,%d), (%d,%d), (%d,%d) and %d\n%!" (fst t1)
+      (snd t1) (fst t2) (snd t2) (fst t3) (snd t3) final;
   let grid = Array.make_matrix grid_size grid_size 0 in
   let corners = IntMap.filter (fun _ v -> IntSet.cardinal v = 2) map in
   let corner, _ = IntMap.choose corners in
@@ -55,7 +62,7 @@ let day display _pool input_buffer =
   grid.(0).(0) <- corner;
   let rec go_diag xy =
     let up_left = grid.(xy - 1).(xy - 1) in
-    if xy = grid_size then up_left
+    if xy = grid_size then (up_left, up_left)
     else (
       if display then Printf.printf "Going diagonally at position %d\n%!" xy;
       let n_upleft = IntMap.find up_left map in
@@ -89,4 +96,5 @@ let day display _pool input_buffer =
                "%d should have 2 filtered neighbours, instead has %s\n%!"
                up_left (IntSet.pp n_upleft')))
   in
-  go_diag 1
+  let l, r = go_diag 1 in
+  Printf.sprintf "%d, %d" l r

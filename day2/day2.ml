@@ -38,4 +38,4 @@ let day _display _pool input_buffer =
       let n = parse_int c in
       program.(n) <- program.(n) + 1)
     line;
-  all_steps program
+  string_of_int (all_steps program)

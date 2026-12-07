@@ -74,4 +74,4 @@ let infinite_layers instrs =
 let day _display _pool input_buffer =
   let line = Eio.Buf_read.line input_buffer in
   let instrs = parse_all line in
-  infinite_layers instrs
+  string_of_int (infinite_layers instrs)

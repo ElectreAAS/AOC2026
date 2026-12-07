@@ -68,4 +68,4 @@ let count_squares bin =
 
 let day _display _pool input_buffer =
   let bin = parse input_buffer in
-  count_squares bin
+  string_of_int (count_squares bin)
