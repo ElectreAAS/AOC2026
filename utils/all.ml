@@ -13,6 +13,8 @@ let days : (module DAY) array =
     (module Day4);
     (module Day5);
     (module Day6);
+    (module Day7);
   |]
 
-let expected = [ "0"; "193050"; "103"; "5"; "16"; "35332647"; "12, 22" ]
+let expected =
+  [ "0"; "193050"; "103"; "5"; "16"; "35332647"; "12, 22"; "10185, 13797" ]

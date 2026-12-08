@@ -19,7 +19,8 @@ end
 ## Updating all the files to reference the new day
 
 # utils/all.ml
-sed -i "s/Day$yesterday);/&\n    (module Day$today);/ ; s/  ]/    \"$argv\";\n  ]/" utils/all.ml
+sed -i "s/Day$yesterday);/&\n    (module Day$today);/" utils/all.ml
+sed -i "s/  ]/    \"placeholder\";\n  ]/" utils/all.ml
 
 # utils/dune
 sed -i "s/day$yesterday/& day$today/" utils/dune
@@ -37,7 +38,7 @@ end
 echo "Creating $dir_name/day$today.ml"
 echo "let day _display _pool input_buffer =
   let line = Eio.Buf_read.line input_buffer in
-  String.length line" >$dir_name/day$today.ml
+  line" >$dir_name/day$today.ml
 
 # Create dune file
 echo "Creating $dir_name/dune"
