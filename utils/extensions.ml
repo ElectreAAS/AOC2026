@@ -73,19 +73,14 @@ module List = struct
     in
     aux l []
 
-  let pp oc printer = function
-    | [] -> Printf.fprintf oc "[]"
-    | [ x ] -> Printf.fprintf oc "[%a]" printer x
-    | l ->
-        let rec loop = function
-          | [] -> Printf.fprintf oc "[]"
-          | [ x ] -> Printf.fprintf oc "%a]" printer x
-          | x :: xs ->
-              Printf.fprintf oc "%a; " printer x;
-              loop xs
-        in
-        Printf.fprintf oc "[";
-        loop l
+  let pp fmt printer l =
+    Format.fprintf fmt "[";
+    iteri
+      (fun i e ->
+        if i = 0 then Format.fprintf fmt "%a" printer e
+        else Format.fprintf fmt "; %a" printer e)
+      l;
+    Format.fprintf fmt "]@."
 end
 
 module Array = struct
@@ -99,6 +94,37 @@ module Array = struct
       if i = len then None else if f a.(i) then Some i else loop (i + 1)
     in
     loop 0
+
+  let pp fmt printer a =
+    Format.fprintf fmt "[|";
+    iteri
+      (fun i e ->
+        if i = 0 then Format.fprintf fmt "%a" printer e
+        else Format.fprintf fmt "; %a" printer e)
+      a;
+    Format.fprintf fmt "|]@."
+end
+
+module IntMap = Map.Make (struct
+  type t = int
+
+  let compare = compare
+end)
+
+module IntSet = struct
+  include Set.Make (struct
+    type t = int
+
+    let compare = compare
+  end)
+
+  let pp fmt t =
+    Format.fprintf fmt "#{";
+    List.iteri
+      (fun i e ->
+        if i = 0 then Format.fprintf fmt "%d" e else Format.fprintf fmt "; %d" e)
+      (elements t);
+    Format.fprintf fmt "}@."
 end
 
 type order = Lesser | Equal | Greater

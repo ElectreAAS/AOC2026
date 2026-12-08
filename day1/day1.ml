@@ -1,8 +1,4 @@
-module IntMap = Map.Make (struct
-  type t = int
-
-  let compare = Int.compare
-end)
+open Extensions
 
 let day _display _pool input_buffer =
   let lines = Eio.Buf_read.lines input_buffer in

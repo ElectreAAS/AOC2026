@@ -1,3 +1,5 @@
+open Extensions
+
 type instr =
   | Add of int
   | Mult of int
@@ -42,12 +44,6 @@ let exec_one instr state =
 let exec_throttled instr state =
   let res = exec_one instr state in
   if res > 9999 then state else res
-
-module IntSet = Set.Make (struct
-  type t = int
-
-  let compare = compare
-end)
 
 let infinite_layers instrs =
   let nb_instrs = Array.length instrs in
