@@ -105,17 +105,11 @@ module Array = struct
     Format.fprintf fmt "|]@."
 end
 
-module IntMap = Map.Make (struct
-  type t = int
-
-  let compare = compare
-end)
-
 module IntSet = struct
   include Set.Make (struct
     type t = int
 
-    let compare = compare
+    let compare = Int.compare
   end)
 
   let pp fmt t =
@@ -125,6 +119,36 @@ module IntSet = struct
         if i = 0 then Format.fprintf fmt "%d" e else Format.fprintf fmt "; %d" e)
       (elements t);
     Format.fprintf fmt "}@."
+end
+
+module IntMap = Map.Make (struct
+  type t = int
+
+  let compare = Int.compare
+end)
+
+module StringMap = struct
+  include Map.Make (struct
+    type t = string
+
+    let compare = String.compare
+  end)
+
+  let pp fmt printer t =
+    match cardinal t with
+    | 0 -> Format.fprintf fmt "{}"
+    | 1 ->
+        let k, v = choose t in
+        Format.fprintf fmt "{%s: %a}" k printer v
+    | _ ->
+        Format.fprintf fmt "{";
+        let fk, _ = min_binding t in
+        iter
+          (fun k v ->
+            if k = fk then Format.fprintf fmt "%s: %a" k printer v
+            else Format.fprintf fmt "; %s: %a" k printer v)
+          t;
+        Format.fprintf fmt "}"
 end
 
 type order = Lesser | Equal | Greater

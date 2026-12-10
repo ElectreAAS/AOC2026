@@ -4,8 +4,7 @@ let parse_line line =
   let source, targets = Scanf.sscanf line "%d-%s" (fun l r -> (l, r)) in
   (source, List.map int_of_string (String.split_on_char ',' targets))
 
-let parse_all input_buffer =
-  let seq = Eio.Buf_read.lines input_buffer in
+let parse_all lines =
   Seq.fold_left
     (fun set line ->
       let source, targets = parse_line line in
@@ -24,7 +23,7 @@ let parse_all input_buffer =
               | Some neighs -> Some (IntSet.add source neighs))
             s')
         set targets)
-    IntMap.empty seq
+    IntMap.empty lines
 
 (** Fill the grid row by row, until nodes 1, 2, 3, and [final] are found. We'll
     flip it later. *)
@@ -134,7 +133,7 @@ let turnflip ~t1 ~t2 ~t3 grid seen =
   aux 0 0
 
 let day _display _pool input_buffer =
-  let map = parse_all input_buffer in
+  let map = parse_all (Eio.Buf_read.lines input_buffer) in
   let grid_size = int_of_float (sqrt (float (IntMap.cardinal map))) in
   let t1, t2, t3, final =
     if grid_size = 3 then ((11, 20), (10, 22), (12, 20), 7)
