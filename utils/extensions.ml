@@ -121,6 +121,12 @@ module IntSet = struct
     Format.fprintf fmt "}@."
 end
 
+module StringSet = Set.Make (struct
+  type t = string
+
+  let compare = String.compare
+end)
+
 module IntMap = Map.Make (struct
   type t = int
 
