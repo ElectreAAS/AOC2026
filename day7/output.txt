@@ -1,191 +1,856 @@
-Overwriting [374, 159 from TPN] with [374, 159 from TC]
-Overwriting [between CWNW and GDPQP] with [between VSD and GDPQP]
-Overwriting [191, 188 from KQDV] with [191, 188 from GSRJBC]
-Overwriting [-88, 1 from SWHDKG] with 11910, 20596
-Overwriting [-252, -212 from KSQ] with [-252, -212 from CM]
-Overwriting [between GV and NJPQGS] with [between NJPQGS and TBVBSJ]
-Overwriting [257, 131 from BVMHC] with [6, -104 from SD]
-Overwriting [69, 89 from DDNQSF] with [69, 89 from MSWWS]
-Overwriting [between GBNMJ and FQK] with [between CNNVJV and QCVG]
-Overwriting [between SKKG and WHSWMJ] with [between KKHVWM and WHSWMJ]
-Overwriting [297, 151 from DR] with [297, 151 from DSPNT]
-Overwriting [between JGMJ and VVDPH] with 11469, 19993
-Overwriting [-255, -317 from VBRSG] with [-255, -317 from NRNRKR]
-Overwriting [44, 217 from SKKG] with [44, 217 from KVQSW]
-Overwriting [between TCWBN and VC] with [-319, 173 from PP]
-Overwriting [-63, 51 from KFWGB] with [126, -219 from WPFK]
-Overwriting [between GTC and KJWRB] with [46, 298 from GTW]
-Overwriting [381, -264 from MSPW] with [114, 180 from BR]
-Overwriting [between CNDW and HVWGCM] with [between HVWGCM and FQBKPK]
-Overwriting [between GRKN and BDBWK] with [156, -139 from BFSGVM]
-Overwriting [between TTHGQ and NC] with [between MSRQFF and SSFW]
-Overwriting [between QSV and PTSG] with [-50, -110 from QVSWB]
-Overwriting [348, -129 from TJBP] with [80, -135 from SPH]
-Overwriting [-57, -53 from NFKMD] with 13379, 20588
-Overwriting [between SJFS and HFJ] with [between WGDH and SJFS]
-Overwriting [between TTP and PH] with [between QKNQ and KKHFQ]
-Overwriting [between CPDJ and KMRK] with [95, -125 from RPTP]
-Overwriting [between MQVTD and KWQS] with [between QRM and FMMBM]
-Overwriting 11360, 20819 with [between VVGTJ and KRSCHG]
-Overwriting [between TPW and DHS] with [between HKDCKS and BWKNN]
-Overwriting 13041, 20156 with [between BTJWN and PWDJR]
-Overwriting [-124, -75 from TC] with [-124, -75 from CRMG]
-Overwriting [between DP and SSKCH] with [50, -107 from WQDQSD]
-Overwriting [between KHJS and PWMS] with [between PWMS and HKR]
-Overwriting [-166, 61 from KWWQD] with [-166, 61 from VJFS]
-Overwriting [-5, 189 from WGDJKQ] with [-5, 189 from MFSBM]
-Overwriting [between CT and NBWKB] with [22, 72 from RQ]
-Overwriting 12055, 19737 with [between WJTB and QVSV]
-Overwriting [-6, 104 from QWK] with [-9, 276 from PFCMMW]
-Overwriting [167, 194 from GSS] with [between SPPRG and FDHF]
-Overwriting [between CCCVR and SWST] with [between SWST and PM]
-Overwriting [between TSGQS and VCRG] with [between MWDPQ and KQ]
-Overwriting [between KRJ and FRGCH] with [between FRGCH and FTFQM]
-Overwriting [between HTVTV and QPKKQ] with [-36, 193 from JNP]
-Overwriting [between RND and FFBDQ] with [between JSBHJK and HTMWBW]
-Overwriting [between GH and NGQ] with [-8, 174 from HNJ]
-Overwriting [274, -84 from KFQH] with [274, -84 from FP]
-Overwriting [between SJQT and SH] with [307, 194 from GSW]
-Overwriting [between WSDC and DQ] with [between HM and KWVFG]
-Overwriting [87, 106 from JW] with [87, 106 from KFWGB]
-Overwriting [between NVJTFV and NSBJGN] with 11576, 20526
-Overwriting [between WGG and GBB] with 12492, 20621
-Overwriting [170, -15 from DJKR] with [170, -15 from HHD]
-Overwriting [between BFMDHD and PK] with [101, -146 from CCR]
-Overwriting [between QW and TTQRWC] with [between KRP and HRTM]
-Overwriting 11152, 21193 with [between TP and JGMJ]
-Overwriting [between QJDSP and FKP] with [between RSS and QJDSP]
-Overwriting [between JCBRNQ and KGRT] with [-94, 245 from VHPMBS]
-Overwriting [between MHMBHP and QQW] with [between CDTW and QQW]
-Overwriting [-200, -105 from RSM] with [-200, -105 from VQMSFK]
-Overwriting [between BTGR and TBVBSJ] with [between BTGR and FKP]
-Overwriting [-53, -6 from VQVSBT] with [-53, -6 from WBTF]
-Overwriting [-75, 387 from FFB] with [between MQPBGS and KC]
-Overwriting [46, 99 from NRCGN] with [between SWD and CVH]
-Overwriting [-60, 115 from MJP] with [between WV and BDNF]
-Overwriting [between MSH and FHV] with 13303, 20555
-Overwriting [-240, 194 from HTTHFT] with [between NWPB and DJJQ]
-Overwriting [-1, 136 from QNTV] with 12092, 20386
-Overwriting [95, -125 from RPTP] with [95, -125 from DBFG]
-Overwriting [between SPQP and WKRQ] with [between GPR and QNM]
-Overwriting [134, 152 from KSQ] with [134, 152 from HTBV]
-Overwriting [between RWPMM and JSHT] with [between DN and JSHT]
-Overwriting [-14, 109 from Q] with [between FK and BG]
-Overwriting [-193, -42 from KMQ] with [-193, -42 from WDFDC]
-Overwriting [between HSRNTQ and KBH] with [-146, 97 from TNTPK]
-Overwriting [-111, -31 from KVFRC] with [-111, -31 from BP]
-Overwriting [between TTQRWC and QW] with [-154, 325 from CP]
-Overwriting [between WS and KSVRT] with 11786, 20785
-Overwriting [126, -219 from WPFK] with 10933, 20641
-Overwriting [between WCR and KFHF] with [-152, -45 from GJRWS]
-Overwriting [10, -41 from DM] with [between CPJ and WWVM]
-Overwriting [between NSN and PMKHR] with [between NSN and GFTQVP]
-Overwriting [50, -107 from WQDQSD] with [between QFQWP and RRRS]
-Overwriting [-103, 89 from SWD] with [-103, 89 from QKKGBB]
-Overwriting [between NHJ and KGW] with [between KWVFG and HM]
-Overwriting [44, -4 from KKHVWM] with [44, -4 from BPFVSH]
-Overwriting [113, -125 from BSM] with [274, -35 from QBJKNV]
-Overwriting [between NFPJFJ and NDP] with [-124, 14 from GTNPG]
-Overwriting [101, -146 from CCR] with [-97, -83 from MMC]
-Overwriting [215, -208 from TDN] with [between KPF and CBGNSK]
-Overwriting [-283, 72 from WB] with [-283, 72 from TJ]
-Overwriting [between GBNMJ and VMW] with [between KRVVH and VGS]
-Overwriting [-198, 92 from DMBKPP] with [between RKN and WRQ]
-Overwriting [-184, 196 from MFDHC] with [between WKBV and CJ]
-Overwriting [between TKJ and GKH] with [-176, 277 from BR]
-Overwriting [between DTPJF and QB] with 12409, 21051
-Overwriting [between MQPBGS and KC] with [-75, 387 from KGHRP]
-Overwriting [between BGRPT and TKJ] with [between WWJF and NW]
-Overwriting [429, 100 from MDMF] with [429, 100 from KP]
-Overwriting [between HQRT and BKFKK] with [-90, 83 from NHJ]
-Overwriting [between NQCKP and JKSJ] with [-13, 9 from RMWV]
-Overwriting [-186, -55 from VTKQTC] with 12862, 20451
-Overwriting [between QVSV and CBCMGV] with [between CBCMGV and FHPQ]
-Overwriting [between VCBVVN and SMB] with [between MGNHTH and GQS]
-Overwriting [between BKP and HN] with [-34, 137 from VQBGJC]
-Overwriting [between SDMCR and DQP] with [between DGK and PM]
-Overwriting [between CWBWCS and KRQM] with [between JMRBM and KRQM]
-Overwriting [between SMGQS and BMCGD] with [between HDBQBG and SMGQS]
-Overwriting [between SDBBTT and FCTQBB] with [between SDBBTT and GV]
-Overwriting [270, 81 from CNWVD] with [270, 81 from KCWMS]
-Overwriting [between DKWDQM and DJDJ] with [between JQMG and HFSH]
-Overwriting [between HGQ and SQ] with [277, 56 from QGCDR]
-Overwriting 12051, 19827 with [-47, -2 from BCQSR]
-Overwriting [between RPSCR and FNJMSQ] with 12515, 19276
-Overwriting [between MGNHTH and GQS] with [46, 298 from GTW]
-Overwriting 10286, 20530 with [40, 176 from TTHF]
-Overwriting [between CNNVJV and QCVG] with [211, 105 from HWKFHS]
-Overwriting [258, 14 from QVRPNH] with 12164, 19990
-Overwriting [193, 126 from QSR] with [-265, 109 from T]
-Overwriting 12483, 21254 with [151, 152 from MKVGR]
-Overwriting [150, -303 from GH] with [between NCCRJ and PFNNM]
-Overwriting [-27, -121 from GDMF] with [-27, -121 from HWRS]
-Overwriting [between PVJCT and FKKH] with [between FKKH and PRGV]
-Overwriting 11781, 19877 with [193, 182 from PD]
-Overwriting [-191, 251 from TSWMM] with [-191, 251 from QCJWHS]
-Overwriting [-114, 151 from RGG] with [-114, 151 from MBTFC]
-Overwriting [between FNSWG and TJPJBN] with 12248, 20226
-Overwriting [-257, -163 from JWR] with [-257, -163 from VCM]
-Overwriting 12201, 20141 with [-7, 186 from KHKPD]
-Overwriting [-146, 97 from TNTPK] with [between VTNJMK and TH]
-Overwriting [between BQQ and WWSD] with [between WWSD and SCGNR]
-Overwriting [184, -12 from GVKPQ] with [between TQCSP and BSCH]
-Overwriting [between TP and JGMJ] with [between QBV and FCTQBB]
-Overwriting [-1, 136 from QNTV] with [between TRNCQ and SBWH]
-Overwriting [211, 105 from HWKFHS] with [184, -12 from GVKPQ]
-Overwriting [212, -93 from RHT] with [between RWQ and FKT]
-Overwriting [between RWFF and DPMVK] with 12098, 20542
-Overwriting [between MM and DHWHMV] with [between FNWQQV and DHWHMV]
-Overwriting [between KHJS and WVDNFK] with [between DGK and WVDNFK]
-Overwriting [between HDBQBG and FHKRJN] with [-266, 153 from MV]
-Overwriting [between CQW and BQT] with [between QGPRFH and BQT]
-Overwriting [between SCGNR and SSC] with [between SSC and HQMFNT]
-Overwriting [-29, -139 from KHGF] with [215, -208 from TDN]
-Overwriting [-8, 174 from HNJ] with [between HMW and WQQD]
-Overwriting [301, -86 from KDPR] with 12499, 20295
-Overwriting [between TGTQW and BCST] with 12241, 20379
-Overwriting [-172, -273 from GDMF] with [between NDP and NFPJFJ]
-Overwriting [between JRT and BRCKM] with [between NQCKP and JKSJ]
-Overwriting [between SN and WVKDR] with [between DPP and HJSF]
-Overwriting [-52, 161 from TTHF] with [between WBH and TF]
-Overwriting [between WNHQGW and BWKNN] with [between RC and HQMFNT]
-Overwriting [70, -291 from PRWDJD] with [between JR and DDNQP]
-Overwriting [between NTMFBT and SPJKB] with [-265, 109 from T]
-Overwriting [-164, -105 from WB] with [-164, -105 from BVHND]
-Overwriting [-341, -214 from GB] with [-341, -214 from NQ]
-Overwriting [between GDPQP and HPWQGN] with [between DG and DDKK]
-Overwriting [between BMVS and DSSSM] with [1, -5 from CSBBWT]
-Overwriting [-41, -331 from DH] with [between TMKVB and FDMVT]
-Overwriting [between MF and PMM] with [between VSD and PMM]
-Overwriting [-265, 116 from QTTHS] with [-265, 116 from CFF]
-Overwriting [-155, 79 from KVFRC] with [-155, 79 from KD]
-Overwriting [58, -89 from PRWDJD] with [between HSRNTQ and KBH]
-Overwriting [-10, -61 from VJSGKS] with 11971, 20013
-Overwriting [-169, -5 from FT] with [-169, -5 from BHM]
-Overwriting [168, 279 from BVHND] with [168, 279 from CP]
-Overwriting [between FF and KJSM] with [between JVKNRB and PWJ]
-Overwriting [-22, 243 from KDCRTT] with [between HKDCKS and HBBBRV]
-Overwriting [between KGRT and JCBRNQ] with [between FP and TSWMM]
-Overwriting [between SW and NRNRKR] with [between PDT and PKF]
-Overwriting [between RGCNQ and FSBCS] with [between RGCNQ and CGHGRB]
-Overwriting [-24, -41 from WS] with [between GG and GF]
-Overwriting [-47, -29 from KRSCHG] with [between KGC and NJM]
-Overwriting [between TJTSNB and QPP] with [between KJ and QPP]
-Overwriting 12315, 21283 with [between TRK and NNNKD]
-Overwriting [-136, 14 from MSPKQ] with [between RF and RJB]
-Overwriting [between MHWDV and WFVFP] with [between MHWDV and SGGSRV]
-Overwriting [between DDCSPH and KR] with [between KR and MDVMC]
-Overwriting [between NQDQW and TR] with 10812, 20894
-Overwriting [between RPP and BJKN] with [between PTV and SKJKVQ]
-Overwriting [-319, 173 from PP] with [-94, 245 from VHPMBS]
-Overwriting [between BJBGF and QMBQBS] with [between DN and QMBQBS]
-Overwriting [161, 103 from HBHRQG] with [-60, 115 from MJP]
-Overwriting [between WWB and RQJ] with [-64, 170 from DDCH]
-Overwriting [between TRNCQ and SBWH] with [between KGK and KR]
-Overwriting 12780, 19663 with [between VWBDJ and VTRD]
-Overwriting [172, 23 from GFTQVP] with [172, 23 from CBTVN]
-Overwriting [between JGCWPD and TTCJJH] with [-152, -45 from GJRWS]
-Overwriting [-135, 130 from CNDW] with [between NNNKD and TRK]
-Overwriting [-43, -117 from QNM] with [between SSH and DCRFJD]
-Overwriting [6, -154 from TWN] with [between JKNSD and RN]
-Overwriting [between WVMCVH and JVQKC] with [between TPNT and JVQKC]
+Parsing finished, we have 902 variables & 804 equations.
+Found unsolvable row 6: 1.000000x6 ± -2.000000x1562 ± (others?) = -15767.000000
+Found unsolvable row 7: 1.000000x7 ± -2.000000x1563 ± (others?) = -31936.500000
+Found unsolvable row 22: 1.000000x22 ± 0.500000x1688 ± (others?) = 24776.500000
+Found unsolvable row 23: 1.000000x23 ± 0.500000x1689 ± (others?) = 40650.000000
+Found unsolvable row 24: 1.000000x24 ± 0.500000x1688 ± (others?) = 24770.500000
+Found unsolvable row 25: 1.000000x25 ± 0.500000x1689 ± (others?) = 40804.000000
+Found unsolvable row 34: 1.000000x34 ± 0.500000x1578 ± (others?) = 90260.500000
+Found unsolvable row 35: 1.000000x35 ± 0.500000x1579 ± (others?) = 146393.000000
+Found unsolvable row 38: 1.000000x38 ± 1.000000x1578 ± (others?) = 168858.000000
+Found unsolvable row 39: 1.000000x39 ± 1.000000x1579 ± (others?) = 271768.000000
+Found unsolvable row 40: 1.000000x40 ± 2.000000x1748 ± (others?) = 57675.000000
+Found unsolvable row 41: 1.000000x41 ± 2.000000x1749 ± (others?) = 43034.000000
+Found unsolvable row 52: 1.000000x52 ± 1.000000x1586 ± (others?) = 25006.000000
+Found unsolvable row 53: 1.000000x53 ± 1.000000x1587 ± (others?) = 39527.000000
+Found unsolvable row 54: 1.000000x54 ± 1.000000x1586 ± (others?) = 25058.000000
+Found unsolvable row 55: 1.000000x55 ± 1.000000x1587 ± (others?) = 39828.000000
+Found unsolvable row 56: 1.000000x56 ± -0.500000x58 ± (others?) = 5745.000000
+Found unsolvable row 57: 1.000000x57 ± -0.500000x59 ± (others?) = 10572.000000
+Found unsolvable row 60: 1.000000x62 ± 0.500000x1418 ± (others?) = 20197.312500
+Found unsolvable row 61: 1.000000x63 ± 0.500000x1419 ± (others?) = 31886.625000
+Found unsolvable row 64: 1.000000x66 ± 1.000000x1418 ± (others?) = 27330.625000
+Found unsolvable row 65: 1.000000x67 ± 1.000000x1419 ± (others?) = 43399.250000
+Found unsolvable row 66: 1.000000x68 ± 1.000000x1322 ± (others?) = 69073.000000
+Found unsolvable row 67: 1.000000x69 ± 1.000000x1323 ± (others?) = 123896.000000
+Found unsolvable row 68: 1.000000x70 ± 1.000000x1322 ± (others?) = 68816.000000
+Found unsolvable row 69: 1.000000x71 ± 1.000000x1323 ± (others?) = 123765.000000
+Found unsolvable row 72: 1.000000x74 ± 1.000000x860 ± (others?) = 24526.000000
+Found unsolvable row 73: 1.000000x75 ± 1.000000x861 ± (others?) = 39073.000000
+Found unsolvable row 74: 1.000000x76 ± -1.000000x860 ± (others?) = 112.000000
+Found unsolvable row 75: 1.000000x77 ± -1.000000x861 ± (others?) = 145.000000
+Found unsolvable row 76: 1.000000x78 ± 1.000000x1582 ± (others?) = 23816.000000
+Found unsolvable row 77: 1.000000x79 ± 1.000000x1583 ± (others?) = 39502.000000
+Found unsolvable row 78: 1.000000x80 ± 1.000000x1582 ± (others?) = 23857.000000
+Found unsolvable row 79: 1.000000x81 ± 1.000000x1583 ± (others?) = 39833.000000
+Found unsolvable row 80: 1.000000x82 ± 7.000000x1750 ± (others?) = 238471.000000
+Found unsolvable row 81: 1.000000x83 ± 7.000000x1751 ± (others?) = 419884.000000
+Found unsolvable row 84: 1.000000x86 ± 14.000000x1750 ± (others?) = 465354.000000
+Found unsolvable row 85: 1.000000x87 ± 14.000000x1751 ± (others?) = 818950.000000
+Found unsolvable row 88: 1.000000x90 ± 1.000000x1688 ± (others?) = 25002.000000
+Found unsolvable row 89: 1.000000x91 ± 1.000000x1689 ± (others?) = 40994.000000
+Found unsolvable row 90: 1.000000x92 ± 1.000000x1558 ± (others?) = 74701.000000
+Found unsolvable row 91: 1.000000x93 ± 1.000000x1559 ± (others?) = 122664.000000
+Found unsolvable row 92: 1.000000x94 ± -1.000000x1558 ± (others?) = -24697.000000
+Found unsolvable row 93: 1.000000x95 ± -1.000000x1559 ± (others?) = -40676.000000
+Found unsolvable row 102: 1.000000x104 ± 2.000000x436 ± (others?) = -875368.000000
+Found unsolvable row 103: 1.000000x105 ± 2.000000x437 ± (others?) = -660608.000000
+Found unsolvable row 106: 1.000000x108 ± -28.000000x1596 ± (others?) = -914317.000000
+Found unsolvable row 107: 1.000000x109 ± -28.000000x1597 ± (others?) = -689113.000000
+Found unsolvable row 108: 1.000000x110 ± -0.500000x114 ± (others?) = 6204.500000
+Found unsolvable row 109: 1.000000x111 ± -0.500000x115 ± (others?) = 10525.500000
+Found unsolvable row 116: 1.000000x120 ± 28.000000x1596 ± (others?) = 953657.000000
+Found unsolvable row 117: 1.000000x121 ± 28.000000x1597 ± (others?) = 718165.000000
+Found unsolvable row 118: 1.000000x122 ± 56.000000x1596 ± (others?) = 1887950.000000
+Found unsolvable row 119: 1.000000x123 ± 56.000000x1597 ± (others?) = 1421358.000000
+Found unsolvable row 122: 1.000000x126 ± 1.000000x1408 ± (others?) = 47744.000000
+Found unsolvable row 123: 1.000000x127 ± 1.000000x1409 ± (others?) = 81666.000000
+Found unsolvable row 124: 1.000000x128 ± 1.000000x1408 ± (others?) = 47730.000000
+Found unsolvable row 125: 1.000000x129 ± 1.000000x1409 ± (others?) = 81775.000000
+Found unsolvable row 126: 1.000000x130 ± -0.500000x134 ± (others?) = 5745.000000
+Found unsolvable row 127: 1.000000x131 ± -0.500000x135 ± (others?) = 10572.000000
+Found unsolvable row 130: 1.000000x136 ± 1.000000x1624 ± (others?) = 22858.000000
+Found unsolvable row 131: 1.000000x137 ± 1.000000x1625 ± (others?) = 40600.000000
+Found unsolvable row 132: 1.000000x138 ± 1.000000x140 ± (others?) = 45716.000000
+Found unsolvable row 133: 1.000000x139 ± 1.000000x141 ± (others?) = 81200.000000
+Found unsolvable row 136: 1.000000x144 ± -1.000000x1786 ± (others?) = 444.000000
+Found unsolvable row 137: 1.000000x145 ± -1.000000x1787 ± (others?) = -465.000000
+Found unsolvable row 138: 1.000000x146 ± 1.000000x1786 ± (others?) = 23872.000000
+Found unsolvable row 139: 1.000000x147 ± 1.000000x1787 ± (others?) = 40833.000000
+Found unsolvable row 142: 1.000000x150 ± 1.000000x1534 ± (others?) = 22602.000000
+Found unsolvable row 143: 1.000000x151 ± 1.000000x1535 ± (others?) = 40190.000000
+Found unsolvable row 144: 1.000000x152 ± 1.000000x1534 ± (others?) = 22762.000000
+Found unsolvable row 145: 1.000000x153 ± 1.000000x1535 ± (others?) = 40160.000000
+Found unsolvable row 148: 1.000000x156 ± 0.500000x1688 ± (others?) = 24755.500000
+Found unsolvable row 149: 1.000000x157 ± 0.500000x1689 ± (others?) = 40914.000000
+Found unsolvable row 150: 1.000000x158 ± 1.000000x160 ± (others?) = 49511.000000
+Found unsolvable row 151: 1.000000x159 ± 1.000000x161 ± (others?) = 81828.000000
+Found unsolvable row 152: 1.000000x162 ± 0.500000x1734 ± (others?) = 17006.000000
+Found unsolvable row 153: 1.000000x163 ± 0.500000x1735 ± (others?) = 30670.500000
+Found unsolvable row 156: 1.000000x166 ± 1.000000x1734 ± (others?) = 22723.000000
+Found unsolvable row 157: 1.000000x167 ± 1.000000x1735 ± (others?) = 41188.000000
+Found unsolvable row 158: 1.000000x168 ± 1.000000x1230 ± (others?) = -31496.000000
+Found unsolvable row 159: 1.000000x169 ± 1.000000x1231 ± (others?) = -63379.000000
+Found unsolvable row 160: 1.000000x170 ± 1.000000x1230 ± (others?) = -31669.000000
+Found unsolvable row 161: 1.000000x171 ± 1.000000x1231 ± (others?) = -63301.000000
+Found unsolvable row 166: 1.000000x176 ± -0.500000x180 ± (others?) = 17794.500000
+Found unsolvable row 167: 1.000000x177 ± -0.500000x181 ± (others?) = 30724.500000
+Found unsolvable row 168: 1.000000x178 ± 2.000000x1786 ± (others?) = 35589.000000
+Found unsolvable row 169: 1.000000x179 ± 2.000000x1787 ± (others?) = 61449.000000
+Found unsolvable row 172: 1.000000x184 ± 1.000000x186 ± (others?) = 22754.000000
+Found unsolvable row 173: 1.000000x185 ± 1.000000x187 ± (others?) = 39632.000000
+Found unsolvable row 174: 1.000000x188 ± 0.500000x1734 ± (others?) = 17387.000000
+Found unsolvable row 175: 1.000000x189 ± 0.500000x1735 ± (others?) = 30913.500000
+Found unsolvable row 176: 1.000000x190 ± 0.500000x1734 ± (others?) = 17006.000000
+Found unsolvable row 177: 1.000000x191 ± 0.500000x1735 ± (others?) = 30670.500000
+Found unsolvable row 186: 1.000000x200 ± 1.000000x202 ± (others?) = 23536.000000
+Found unsolvable row 187: 1.000000x201 ± 1.000000x203 ± (others?) = 39772.000000
+Found unsolvable row 192: 1.000000x208 ± 1.000000x210 ± (others?) = 23882.000000
+Found unsolvable row 193: 1.000000x209 ± 1.000000x211 ± (others?) = 38610.000000
+Found unsolvable row 204: 1.000000x222 ± 1.000000x1624 ± (others?) = 22858.000000
+Found unsolvable row 205: 1.000000x223 ± 1.000000x1625 ± (others?) = 40600.000000
+Found unsolvable row 206: 1.000000x224 ± 1.000000x1208 ± (others?) = 583836.000000
+Found unsolvable row 207: 1.000000x225 ± 1.000000x1209 ± (others?) = 1051663.000000
+Found unsolvable row 208: 1.000000x226 ± -1.000000x1208 ± (others?) = -538120.000000
+Found unsolvable row 209: 1.000000x227 ± -1.000000x1209 ± (others?) = -970463.000000
+Found unsolvable row 210: 1.000000x228 ± 1.000000x1764 ± (others?) = 37799.000000
+Found unsolvable row 211: 1.000000x229 ± 1.000000x1765 ± (others?) = 28547.000000
+Found unsolvable row 212: 1.000000x230 ± 1.000000x1764 ± (others?) = 37817.000000
+Found unsolvable row 213: 1.000000x231 ± 1.000000x1765 ± (others?) = 28477.000000
+Found unsolvable row 214: 1.000000x232 ± 7.000000x1750 ± (others?) = 238664.000000
+Found unsolvable row 215: 1.000000x233 ± 7.000000x1751 ± (others?) = 420010.000000
+Found unsolvable row 216: 1.000000x234 ± 2.000000x1574 ± (others?) = 96788.000000
+Found unsolvable row 217: 1.000000x235 ± 2.000000x1575 ± (others?) = 70884.000000
+Found unsolvable row 218: 1.000000x236 ± 2.000000x1574 ± (others?) = 96655.000000
+Found unsolvable row 219: 1.000000x237 ± 2.000000x1575 ± (others?) = 71071.000000
+Found unsolvable row 228: 1.000000x246 ± 1.000000x1582 ± (others?) = 29856.500000
+Found unsolvable row 229: 1.000000x247 ± 1.000000x1583 ± (others?) = 50117.000000
+Found unsolvable row 230: 1.000000x248 ± 2.000000x1582 ± (others?) = 47714.000000
+Found unsolvable row 231: 1.000000x249 ± 2.000000x1583 ± (others?) = 79666.000000
+Found unsolvable row 234: 1.000000x252 ± 1.000000x1786 ± (others?) = 23858.000000
+Found unsolvable row 235: 1.000000x253 ± 1.000000x1787 ± (others?) = 40942.000000
+Found unsolvable row 236: 1.000000x254 ± -1.000000x1408 ± (others?) = -14.000000
+Found unsolvable row 237: 1.000000x255 ± -1.000000x1409 ± (others?) = 109.000000
+Found unsolvable row 244: 1.000000x262 ± 1.000000x1762 ± (others?) = 20388.000000
+Found unsolvable row 245: 1.000000x263 ± 1.000000x1763 ± (others?) = 41030.000000
+Found unsolvable row 246: 1.000000x264 ± 1.000000x1762 ± (others?) = 20733.000000
+Found unsolvable row 247: 1.000000x265 ± 1.000000x1763 ± (others?) = 41074.000000
+Found unsolvable row 248: 1.000000x266 ± 1.000000x636 ± (others?) = 38596.000000
+Found unsolvable row 249: 1.000000x267 ± 1.000000x637 ± (others?) = 28133.000000
+Found unsolvable row 250: 1.000000x268 ± 1.000000x636 ± (others?) = 38638.000000
+Found unsolvable row 251: 1.000000x269 ± 1.000000x637 ± (others?) = 27875.000000
+Found unsolvable row 260: 1.000000x278 ± 0.500000x1582 ± (others?) = 54143.000000
+Found unsolvable row 261: 1.000000x279 ± 0.500000x1583 ± (others?) = 87858.500000
+Found unsolvable row 262: 1.000000x280 ± 1.000000x1582 ± (others?) = 23857.000000
+Found unsolvable row 263: 1.000000x281 ± 1.000000x1583 ± (others?) = 39833.000000
+Found unsolvable row 264: 1.000000x282 ± 12.000000x1772 ± (others?) = 84429.000000
+Found unsolvable row 265: 1.000000x283 ± 12.000000x1773 ± (others?) = 135884.000000
+Found unsolvable row 266: 1.000000x284 ± 6.000000x1772 ± (others?) = 48511.000000
+Found unsolvable row 267: 1.000000x285 ± 6.000000x1773 ± (others?) = 77408.000000
+Found unsolvable row 268: 1.000000x286 ± 6.000000x1772 ± (others?) = 48235.000000
+Found unsolvable row 269: 1.000000x287 ± 6.000000x1773 ± (others?) = 77480.000000
+Found unsolvable row 270: 1.000000x288 ± 6.000000x1772 ± (others?) = 48165.000000
+Found unsolvable row 271: 1.000000x289 ± 6.000000x1773 ± (others?) = 77475.000000
+Found unsolvable row 272: 1.000000x290 ± 1.000000x1182 ± (others?) = 96377.000000
+Found unsolvable row 273: 1.000000x291 ± 1.000000x1183 ± (others?) = 154775.000000
+Found unsolvable row 274: 1.000000x292 ± -1.000000x1182 ± (others?) = -47.000000
+Found unsolvable row 275: 1.000000x293 ± -1.000000x1183 ± (others?) = 175.000000
+Found unsolvable row 276: 1.000000x294 ± -56.000000x1750 ± (others?) = -1660297.000000
+Found unsolvable row 277: 1.000000x295 ± -56.000000x1751 ± (others?) = -2920857.000000
+Found unsolvable row 278: 1.000000x296 ± -1.000000x974 ± (others?) = 175.000000
+Found unsolvable row 279: 1.000000x297 ± -1.000000x975 ± (others?) = -83.000000
+Found unsolvable row 280: 1.000000x298 ± 1.000000x974 ± (others?) = -3320769.000000
+Found unsolvable row 281: 1.000000x299 ± 1.000000x975 ± (others?) = -5841631.000000
+Found unsolvable row 282: 1.000000x300 ± 6.000000x1772 ± (others?) = 48212.000000
+Found unsolvable row 283: 1.000000x301 ± 6.000000x1773 ± (others?) = 77300.000000
+Found unsolvable row 284: 1.000000x302 ± -1.000000x1240 ± (others?) = -155.000000
+Found unsolvable row 285: 1.000000x303 ± -1.000000x1241 ± (others?) = -161.000000
+Found unsolvable row 286: 1.000000x304 ± 1.000000x1240 ± (others?) = 96579.000000
+Found unsolvable row 287: 1.000000x305 ± 1.000000x1241 ± (others?) = 154761.000000
+Found unsolvable row 288: 1.000000x306 ± 6.000000x1772 ± (others?) = 48367.000000
+Found unsolvable row 289: 1.000000x307 ± 6.000000x1773 ± (others?) = 77461.000000
+Found unsolvable row 290: 1.000000x308 ± 6.000000x1772 ± (others?) = 48345.000000
+Found unsolvable row 291: 1.000000x309 ± 6.000000x1773 ± (others?) = 77389.000000
+Found unsolvable row 294: 1.000000x312 ± 2.000000x636 ± (others?) = 58111.000000
+Found unsolvable row 295: 1.000000x313 ± 2.000000x637 ± (others?) = 42025.000000
+Found unsolvable row 304: 1.000000x322 ± 1.000000x1734 ± (others?) = 22499.000000
+Found unsolvable row 305: 1.000000x323 ± 1.000000x1735 ± (others?) = 41438.000000
+Found unsolvable row 306: 1.000000x324 ± 1.000000x1734 ± (others?) = 22764.000000
+Found unsolvable row 307: 1.000000x325 ± 1.000000x1735 ± (others?) = 41322.000000
+Found unsolvable row 310: 1.000000x328 ± -1.000000x738 ± (others?) = -634.000000
+Found unsolvable row 311: 1.000000x329 ± -1.000000x739 ± (others?) = 2400.000000
+Found unsolvable row 312: 1.000000x330 ± 1.000000x738 ± (others?) = 22938.000000
+Found unsolvable row 313: 1.000000x331 ± 1.000000x739 ± (others?) = 39986.000000
+Found unsolvable row 320: 1.000000x338 ± 7.000000x1750 ± (others?) = 238900.000000
+Found unsolvable row 321: 1.000000x339 ± 7.000000x1751 ± (others?) = 420232.000000
+Found unsolvable row 322: 1.000000x340 ± 3.000000x1754 ± (others?) = 47277.000000
+Found unsolvable row 323: 1.000000x341 ± 3.000000x1755 ± (others?) = 83983.000000
+Found unsolvable row 324: 1.000000x342 ± 14.000000x1750 ± (others?) = 430523.000000
+Found unsolvable row 325: 1.000000x343 ± 14.000000x1751 ± (others?) = 756481.000000
+Found unsolvable row 326: 1.000000x344 ± 1.000000x1688 ± (others?) = 24836.000000
+Found unsolvable row 327: 1.000000x345 ± 1.000000x1689 ± (others?) = 41055.000000
+Found unsolvable row 328: 1.000000x346 ± 0.500000x436 ± (others?) = -204320.750000
+Found unsolvable row 329: 1.000000x347 ± 0.500000x437 ± (others?) = -154610.500000
+Found unsolvable row 330: 1.000000x348 ± 0.500000x436 ± (others?) = -204273.750000
+Found unsolvable row 331: 1.000000x349 ± 0.500000x437 ± (others?) = -154500.500000
+Found unsolvable row 338: 1.000000x356 ± 0.125000x1582 ± (others?) = 149659.875000
+Found unsolvable row 339: 1.000000x357 ± 0.125000x1583 ± (others?) = 259663.750000
+Found unsolvable row 340: 1.000000x358 ± 0.125000x1582 ± (others?) = 149649.875000
+Found unsolvable row 341: 1.000000x359 ± 0.125000x1583 ± (others?) = 259704.750000
+Found unsolvable row 348: 1.000000x366 ± 2.000000x1418 ± (others?) = 41440.250000
+Found unsolvable row 349: 1.000000x367 ± 2.000000x1419 ± (others?) = 66430.500000
+Found unsolvable row 354: 1.000000x372 ± 1.000000x374 ± (others?) = 24818.000000
+Found unsolvable row 355: 1.000000x373 ± 1.000000x375 ± (others?) = 42102.000000
+Found unsolvable row 356: 1.000000x376 ± 1.000000x1416 ± (others?) = 23388.000000
+Found unsolvable row 357: 1.000000x377 ± 1.000000x1417 ± (others?) = 40918.000000
+Found unsolvable row 358: 1.000000x378 ± 1.000000x1416 ± (others?) = 23624.000000
+Found unsolvable row 359: 1.000000x379 ± 1.000000x1417 ± (others?) = 40784.000000
+Found unsolvable row 360: 1.000000x380 ± -0.500000x384 ± (others?) = 17267.500000
+Found unsolvable row 361: 1.000000x381 ± -0.500000x385 ± (others?) = 31017.000000
+Found unsolvable row 362: 1.000000x382 ± 2.000000x1734 ± (others?) = 34535.000000
+Found unsolvable row 363: 1.000000x383 ± 2.000000x1735 ± (others?) = 62034.000000
+Found unsolvable row 364: 1.000000x386 ± 3.000000x1754 ± (others?) = 47132.000000
+Found unsolvable row 365: 1.000000x387 ± 3.000000x1755 ± (others?) = 84164.000000
+Found unsolvable row 366: 1.000000x388 ± -1.000000x1212 ± (others?) = -48.000000
+Found unsolvable row 367: 1.000000x389 ± -1.000000x1213 ± (others?) = 486.000000
+Found unsolvable row 368: 1.000000x390 ± 1.000000x1212 ± (others?) = 94312.000000
+Found unsolvable row 369: 1.000000x391 ± 1.000000x1213 ± (others?) = 167842.000000
+Found unsolvable row 374: 1.000000x396 ± 12.000000x1754 ± (others?) = 153400.000000
+Found unsolvable row 375: 1.000000x397 ± 12.000000x1755 ± (others?) = 273685.000000
+Found unsolvable row 382: 1.000000x404 ± 1.000000x406 ± (others?) = 23536.000000
+Found unsolvable row 383: 1.000000x405 ± 1.000000x407 ± (others?) = 39772.000000
+Found unsolvable row 388: 1.000000x412 ± 0.500000x1734 ± (others?) = 17046.000000
+Found unsolvable row 389: 1.000000x413 ± 0.500000x1735 ± (others?) = 30699.500000
+Found unsolvable row 390: 1.000000x414 ± 1.000000x1470 ± (others?) = 34115.000000
+Found unsolvable row 391: 1.000000x415 ± 1.000000x1471 ± (others?) = 61766.000000
+Found unsolvable row 394: 1.000000x418 ± 2.000000x1470 ± (others?) = 56801.000000
+Found unsolvable row 395: 1.000000x419 ± 2.000000x1471 ± (others?) = 102998.000000
+Found unsolvable row 396: 1.000000x420 ± 2.000000x1748 ± (others?) = 57611.000000
+Found unsolvable row 397: 1.000000x421 ± 2.000000x1749 ± (others?) = 42846.000000
+Found unsolvable row 398: 1.000000x422 ± 2.000000x1786 ± (others?) = 35642.000000
+Found unsolvable row 399: 1.000000x423 ± 2.000000x1787 ± (others?) = 61452.000000
+Found unsolvable row 400: 1.000000x424 ± 0.500000x1734 ± (others?) = 17387.000000
+Found unsolvable row 401: 1.000000x425 ± 0.500000x1735 ± (others?) = 30913.500000
+Found unsolvable row 402: 1.000000x426 ± -0.500000x1734 ± (others?) = 53897.000000
+Found unsolvable row 403: 1.000000x427 ± -0.500000x1735 ± (others?) = 91990.500000
+Found unsolvable row 412: 2.000000x436 ± -14.000000x1596 ± (others?) = -427993.500000
+Found unsolvable row 413: 2.000000x437 ± -14.000000x1597 ± (others?) = -323202.000000
+Found unsolvable row 422: 1.000000x446 ± -6.000000x1448 ± (others?) = -269926.000000
+Found unsolvable row 423: 1.000000x447 ± -6.000000x1449 ± (others?) = -484651.500000
+Found unsolvable row 424: 1.000000x448 ± -1.000000x1096 ± (others?) = 10.000000
+Found unsolvable row 425: 1.000000x449 ± -1.000000x1097 ± (others?) = -79.000000
+Found unsolvable row 426: 1.000000x450 ± 1.000000x1096 ± (others?) = -539862.000000
+Found unsolvable row 427: 1.000000x451 ± 1.000000x1097 ± (others?) = -969224.000000
+Found unsolvable row 428: 1.000000x452 ± 6.000000x1772 ± (others?) = 48234.000000
+Found unsolvable row 429: 1.000000x453 ± 6.000000x1773 ± (others?) = 77564.000000
+Found unsolvable row 430: 1.000000x454 ± 6.000000x1536 ± (others?) = 83607.000000
+Found unsolvable row 431: 1.000000x455 ± 6.000000x1537 ± (others?) = 142701.000000
+Found unsolvable row 432: 1.000000x456 ± 12.000000x1536 ± (others?) = 155584.000000
+Found unsolvable row 433: 1.000000x457 ± 12.000000x1537 ± (others?) = 265012.000000
+Found unsolvable row 438: 1.000000x462 ± -0.500000x466 ± (others?) = 6189.000000
+Found unsolvable row 439: 1.000000x463 ± -0.500000x467 ± (others?) = 9867.000000
+Found unsolvable row 442: 1.000000x468 ± 1.000000x1690 ± (others?) = 21653.000000
+Found unsolvable row 443: 1.000000x469 ± 1.000000x1691 ± (others?) = 41493.000000
+Found unsolvable row 444: 1.000000x470 ± 1.000000x554 ± (others?) = 43250.000000
+Found unsolvable row 445: 1.000000x471 ± 1.000000x555 ± (others?) = 82969.000000
+Found unsolvable row 446: 1.000000x472 ± -1.000000x554 ± (others?) = 56.000000
+Found unsolvable row 447: 1.000000x473 ± -1.000000x555 ± (others?) = 17.000000
+Found unsolvable row 452: 1.000000x478 ± 7.000000x1750 ± (others?) = 238664.000000
+Found unsolvable row 453: 1.000000x479 ± 7.000000x1751 ± (others?) = 420010.000000
+Found unsolvable row 456: 1.000000x482 ± 14.000000x1750 ± (others?) = 466288.000000
+Found unsolvable row 457: 1.000000x483 ± 14.000000x1751 ± (others?) = 820425.000000
+Found unsolvable row 458: 1.000000x484 ± 1.000000x1240 ± (others?) = 96734.000000
+Found unsolvable row 459: 1.000000x485 ± 1.000000x1241 ± (others?) = 154922.000000
+Found unsolvable row 460: 1.000000x486 ± 6.000000x1754 ± (others?) = 82267.000000
+Found unsolvable row 461: 1.000000x487 ± 6.000000x1755 ± (others?) = 147726.000000
+Found unsolvable row 462: 1.000000x488 ± 6.000000x1754 ± (others?) = 82458.000000
+Found unsolvable row 463: 1.000000x489 ± 6.000000x1755 ± (others?) = 147475.000000
+Found unsolvable row 464: 1.000000x490 ± 0.500000x1620 ± (others?) = 13322.000000
+Found unsolvable row 465: 1.000000x491 ± 0.500000x1621 ± (others?) = 19559.000000
+Found unsolvable row 466: 1.000000x492 ± 0.500000x1620 ± (others?) = 13232.000000
+Found unsolvable row 467: 1.000000x493 ± 0.500000x1621 ± (others?) = 19642.000000
+Found unsolvable row 474: 1.000000x500 ± 2.000000x1442 ± (others?) = 58892.000000
+Found unsolvable row 475: 1.000000x501 ± 2.000000x1443 ± (others?) = 43876.000000
+Found unsolvable row 480: 1.000000x506 ± 0.500000x1624 ± (others?) = 17117.500000
+Found unsolvable row 481: 1.000000x507 ± 0.500000x1625 ± (others?) = 30208.000000
+Found unsolvable row 484: 1.000000x510 ± 6.000000x1772 ± (others?) = 48642.000000
+Found unsolvable row 485: 1.000000x511 ± 6.000000x1773 ± (others?) = 77239.000000
+Found unsolvable row 486: 1.000000x512 ± -1.000000x1534 ± (others?) = 74522.000000
+Found unsolvable row 487: 1.000000x513 ± -1.000000x1535 ± (others?) = 114318.000000
+Found unsolvable row 488: 1.000000x514 ± 2.000000x1562 ± (others?) = 38396.000000
+Found unsolvable row 489: 1.000000x515 ± 2.000000x1563 ± (others?) = 72312.500000
+Found unsolvable row 490: 1.000000x516 ± 2.000000x1562 ± (others?) = 38142.000000
+Found unsolvable row 491: 1.000000x517 ± 2.000000x1563 ± (others?) = 72141.500000
+Found unsolvable row 492: 1.000000x518 ± 3.000000x1754 ± (others?) = 47132.000000
+Found unsolvable row 493: 1.000000x519 ± 3.000000x1755 ± (others?) = 84164.000000
+Found unsolvable row 494: 1.000000x520 ± 1.000000x522 ± (others?) = 94264.000000
+Found unsolvable row 495: 1.000000x521 ± 1.000000x523 ± (others?) = 168328.000000
+Found unsolvable row 498: 1.000000x526 ± -2.000000x1562 ± (others?) = -15931.000000
+Found unsolvable row 499: 1.000000x527 ± -2.000000x1563 ± (others?) = -32041.500000
+Found unsolvable row 502: 1.000000x530 ± -1.000000x1416 ± (others?) = -236.000000
+Found unsolvable row 503: 1.000000x531 ± -1.000000x1417 ± (others?) = 134.000000
+Found unsolvable row 508: 1.000000x536 ± -1.000000x1738 ± (others?) = -220.000000
+Found unsolvable row 509: 1.000000x537 ± -1.000000x1739 ± (others?) = 230.000000
+Found unsolvable row 510: 1.000000x538 ± 1.000000x1738 ± (others?) = 22468.000000
+Found unsolvable row 511: 1.000000x539 ± 1.000000x1739 ± (others?) = 40214.000000
+Found unsolvable row 512: 1.000000x540 ± 1.000000x1748 ± (others?) = 38387.000000
+Found unsolvable row 513: 1.000000x541 ± 1.000000x1749 ± (others?) = 28791.000000
+Found unsolvable row 514: 1.000000x542 ± 1.000000x1574 ± (others?) = 77257.000000
+Found unsolvable row 515: 1.000000x543 ± 1.000000x1575 ± (others?) = 56900.000000
+Found unsolvable row 522: 1.000000x550 ± 12.000000x1448 ± (others?) = 573297.000000
+Found unsolvable row 523: 1.000000x551 ± 12.000000x1449 ± (others?) = 1031104.000000
+Found unsolvable row 524: 1.000000x552 ± 1.000000x554 ± (others?) = 43194.000000
+Found unsolvable row 525: 1.000000x553 ± 1.000000x555 ± (others?) = 82952.000000
+Found unsolvable row 526: 1.000000x556 ± -3.000000x1448 ± (others?) = -115770.000000
+Found unsolvable row 527: 1.000000x557 ± -3.000000x1449 ± (others?) = -206130.000000
+Found unsolvable row 528: 1.000000x558 ± -6.000000x1448 ± (others?) = -269936.000000
+Found unsolvable row 529: 1.000000x559 ± -6.000000x1449 ± (others?) = -484572.500000
+Found unsolvable row 530: 1.000000x560 ± 2.000000x1562 ± (others?) = 38396.000000
+Found unsolvable row 531: 1.000000x561 ± 2.000000x1563 ± (others?) = 72312.500000
+Found unsolvable row 532: 1.000000x562 ± 2.000000x1470 ± (others?) = 56801.000000
+Found unsolvable row 533: 1.000000x563 ± 2.000000x1471 ± (others?) = 102998.000000
+Found unsolvable row 534: 1.000000x564 ± 4.000000x1470 ± (others?) = 101508.000000
+Found unsolvable row 535: 1.000000x565 ± 4.000000x1471 ± (others?) = 185868.000000
+Found unsolvable row 544: 1.000000x574 ± 1.000000x1204 ± (others?) = 23904.000000
+Found unsolvable row 545: 1.000000x575 ± 1.000000x1205 ± (others?) = 41395.000000
+Found unsolvable row 546: 1.000000x576 ± -1.000000x1204 ± (others?) = -292.000000
+Found unsolvable row 547: 1.000000x577 ± -1.000000x1205 ± (others?) = 311.000000
+Found unsolvable row 556: 1.000000x586 ± -0.500000x590 ± (others?) = 6225.000000
+Found unsolvable row 557: 1.000000x587 ± -0.500000x591 ± (others?) = 10576.500000
+Found unsolvable row 562: 1.000000x594 ± -2.000000x1562 ± (others?) = -15599.000000
+Found unsolvable row 563: 1.000000x595 ± -2.000000x1563 ± (others?) = -31657.500000
+Found unsolvable row 564: 1.000000x596 ± -2.000000x1562 ± (others?) = -15767.000000
+Found unsolvable row 565: 1.000000x597 ± -2.000000x1563 ± (others?) = -31936.500000
+Found unsolvable row 568: 1.000000x600 ± 1.000000x602 ± (others?) = 22960.000000
+Found unsolvable row 569: 1.000000x601 ± 1.000000x603 ± (others?) = 41430.000000
+Found unsolvable row 576: 1.000000x610 ± 1.000000x1688 ± (others?) = 49532.000000
+Found unsolvable row 577: 1.000000x611 ± 1.000000x1689 ± (others?) = 81564.000000
+Found unsolvable row 578: 1.000000x612 ± 1.000000x1688 ± (others?) = 49553.000000
+Found unsolvable row 579: 1.000000x613 ± 1.000000x1689 ± (others?) = 81300.000000
+Found unsolvable row 580: 1.000000x614 ± 1.000000x1322 ± (others?) = 69067.000000
+Found unsolvable row 581: 1.000000x615 ± 1.000000x1323 ± (others?) = 124000.000000
+Found unsolvable row 588: 1.000000x622 ± -0.500000x1724 ± (others?) = 5197.000000
+Found unsolvable row 589: 1.000000x623 ± -0.500000x1725 ± (others?) = 10482.500000
+Found unsolvable row 590: 1.000000x624 ± 0.500000x1724 ± (others?) = 17679.000000
+Found unsolvable row 591: 1.000000x625 ± 0.500000x1725 ± (others?) = 31759.500000
+Found unsolvable row 594: 1.000000x628 ± 1.000000x1728 ± (others?) = 22344.000000
+Found unsolvable row 595: 1.000000x629 ± 1.000000x1729 ± (others?) = 40643.000000
+Found unsolvable row 596: 1.000000x630 ± -1.000000x1728 ± (others?) = -10.000000
+Found unsolvable row 597: 1.000000x631 ± -1.000000x1729 ± (others?) = 35.000000
+Found unsolvable row 598: 1.000000x632 ± 2.000000x1764 ± (others?) = 56660.000000
+Found unsolvable row 599: 1.000000x633 ± 2.000000x1765 ± (others?) = 42641.000000
+Found unsolvable row 600: 1.000000x634 ± 6.000000x670 ± (others?) = 19252498.000000
+Found unsolvable row 601: 1.000000x635 ± 6.000000x671 ± (others?) = 14196400.000000
+Found unsolvable row 604: 1.000000x638 ± 12.000000x670 ± (others?) = 38485674.000000
+Found unsolvable row 605: 1.000000x639 ± 12.000000x671 ± (others?) = 28378631.000000
+Found unsolvable row 608: 1.000000x642 ± -2.000000x1272 ± (others?) = -13160.000000
+Found unsolvable row 609: 1.000000x643 ± -2.000000x1273 ± (others?) = -20218.000000
+Found unsolvable row 610: 1.000000x644 ± -2.000000x1272 ± (others?) = -13266.000000
+Found unsolvable row 611: 1.000000x645 ± -2.000000x1273 ± (others?) = -20039.000000
+Found unsolvable row 612: 1.000000x646 ± -1.000000x1470 ± (others?) = 30994.500000
+Found unsolvable row 613: 1.000000x647 ± -1.000000x1471 ± (others?) = 50304.500000
+Found unsolvable row 620: 1.000000x654 ± 2.000000x1690 ± (others?) = 43290.000000
+Found unsolvable row 621: 1.000000x655 ± 2.000000x1691 ± (others?) = 83141.000000
+Found unsolvable row 622: 1.000000x656 ± 1.000000x1752 ± (others?) = 21624.000000
+Found unsolvable row 623: 1.000000x657 ± 1.000000x1753 ± (others?) = 41788.000000
+Found unsolvable row 628: 1.000000x662 ± 6.000000x1772 ± (others?) = 48165.000000
+Found unsolvable row 629: 1.000000x663 ± 6.000000x1773 ± (others?) = 77475.000000
+Found unsolvable row 630: 1.000000x664 ± 0.250000x1582 ± (others?) = 39606.250000
+Found unsolvable row 631: 1.000000x665 ± 0.250000x1583 ± (others?) = 64260.750000
+Found unsolvable row 632: 1.000000x666 ± 0.500000x1688 ± (others?) = 24959.500000
+Found unsolvable row 633: 1.000000x667 ± 0.500000x1689 ± (others?) = 40645.000000
+Found unsolvable row 634: 1.000000x668 ± 0.500000x1582 ± (others?) = 54253.000000
+Found unsolvable row 635: 1.000000x669 ± 0.500000x1583 ± (others?) = 87876.500000
+Found unsolvable row 636: 4.000000x670 ± -2.000000x1748 ± (others?) = 9636115.000000
+Found unsolvable row 637: 4.000000x671 ± -2.000000x1749 ± (others?) = 7105368.000000
+Found unsolvable row 640: 1.000000x674 ± -0.500000x676 ± (others?) = 27071.500000
+Found unsolvable row 641: 1.000000x675 ± -0.500000x677 ± (others?) = 43929.250000
+Found unsolvable row 642: 1.000000x678 ± 0.500000x1582 ± (others?) = 54143.000000
+Found unsolvable row 643: 1.000000x679 ± 0.500000x1583 ± (others?) = 87858.500000
+Found unsolvable row 644: 1.000000x680 ± -2.000000x1562 ± (others?) = -15921.000000
+Found unsolvable row 645: 1.000000x681 ± -2.000000x1563 ± (others?) = -31611.500000
+Found unsolvable row 646: 1.000000x682 ± 1.000000x684 ± (others?) = -31842.000000
+Found unsolvable row 647: 1.000000x683 ± 1.000000x685 ± (others?) = -63223.000000
+Found unsolvable row 656: 1.000000x694 ± 1.000000x1212 ± (others?) = 94457.000000
+Found unsolvable row 657: 1.000000x695 ± 1.000000x1213 ± (others?) = 167661.000000
+Found unsolvable row 658: 1.000000x696 ± 1.000000x1676 ± (others?) = 22876.000000
+Found unsolvable row 659: 1.000000x697 ± 1.000000x1677 ± (others?) = 42242.000000
+Found unsolvable row 660: 1.000000x698 ± 1.000000x1676 ± (others?) = 23101.000000
+Found unsolvable row 661: 1.000000x699 ± 1.000000x1677 ± (others?) = 42139.000000
+Found unsolvable row 664: 1.000000x702 ± -1.000000x894 ± (others?) = 211.000000
+Found unsolvable row 665: 1.000000x703 ± -1.000000x895 ± (others?) = 99.000000
+Found unsolvable row 666: 1.000000x704 ± -2.000000x894 ± (others?) = -11068.000000
+Found unsolvable row 667: 1.000000x705 ± -2.000000x895 ± (others?) = -20946.000000
+Found unsolvable row 670: 1.000000x708 ± 2.000000x1284 ± (others?) = 1038954.000000
+Found unsolvable row 671: 1.000000x709 ± 2.000000x1285 ± (others?) = 1813142.000000
+Found unsolvable row 672: 1.000000x710 ± 2.000000x1284 ± (others?) = 1039064.000000
+Found unsolvable row 673: 1.000000x711 ± 2.000000x1285 ± (others?) = 1813160.000000
+Found unsolvable row 674: 1.000000x712 ± 1.000000x1688 ± (others?) = 25002.000000
+Found unsolvable row 675: 1.000000x713 ± 1.000000x1689 ± (others?) = 40994.000000
+Found unsolvable row 676: 1.000000x714 ± 1.000000x1688 ± (others?) = 25017.000000
+Found unsolvable row 677: 1.000000x715 ± 1.000000x1689 ± (others?) = 41050.000000
+Found unsolvable row 678: 1.000000x716 ± 0.500000x1624 ± (others?) = 17414.500000
+Found unsolvable row 679: 1.000000x717 ± 0.500000x1625 ± (others?) = 30359.000000
+Found unsolvable row 680: 1.000000x718 ± 12.000000x1504 ± (others?) = -9873474.000000
+Found unsolvable row 681: 1.000000x719 ± 12.000000x1505 ± (others?) = -17377754.000000
+Found unsolvable row 682: 1.000000x720 ± 1.000000x722 ± (others?) = 25692.000000
+Found unsolvable row 683: 1.000000x721 ± 1.000000x723 ± (others?) = 42356.000000
+Found unsolvable row 686: 1.000000x726 ± -1.000000x1444 ± (others?) = -72286.000000
+Found unsolvable row 687: 1.000000x727 ± -1.000000x1445 ± (others?) = -115938.000000
+Found unsolvable row 688: 1.000000x728 ± 1.000000x1444 ± (others?) = 97316.000000
+Found unsolvable row 689: 1.000000x729 ± 1.000000x1445 ± (others?) = 154490.000000
+Found unsolvable row 690: 1.000000x730 ± -0.500000x734 ± (others?) = 129846.750000
+Found unsolvable row 691: 1.000000x731 ± -0.500000x735 ± (others?) = 227574.375000
+Found unsolvable row 692: 1.000000x732 ± -0.250000x1734 ± (others?) = 259693.500000
+Found unsolvable row 693: 1.000000x733 ± -0.250000x1735 ± (others?) = 455148.750000
+Found unsolvable row 694: 1.000000x736 ± 0.500000x1624 ± (others?) = 17117.500000
+Found unsolvable row 695: 1.000000x737 ± 0.500000x1625 ± (others?) = 30208.000000
+Found unsolvable row 698: 1.000000x742 ± -0.500000x744 ± (others?) = 5745.000000
+Found unsolvable row 699: 1.000000x743 ± -0.500000x745 ± (others?) = 10572.000000
+Found unsolvable row 702: 1.000000x748 ± 56.000000x1610 ± (others?) = 1120165.000000
+Found unsolvable row 703: 1.000000x749 ± 56.000000x1611 ± (others?) = 817160.000000
+Found unsolvable row 706: 1.000000x752 ± 1.000000x1734 ± (others?) = 22723.000000
+Found unsolvable row 707: 1.000000x753 ± 1.000000x1735 ± (others?) = 41188.000000
+Found unsolvable row 708: 1.000000x754 ± 2.000000x1734 ± (others?) = 57572.000000
+Found unsolvable row 709: 1.000000x755 ± 2.000000x1735 ± (others?) = 103016.000000
+Found unsolvable row 710: 1.000000x756 ± -2.000000x1780 ± (others?) = -12126.000000
+Found unsolvable row 711: 1.000000x757 ± -2.000000x1781 ± (others?) = -20640.000000
+Found unsolvable row 720: 1.000000x766 ± 6.000000x1448 ± (others?) = 291918.000000
+Found unsolvable row 721: 1.000000x767 ± 6.000000x1449 ± (others?) = 525831.500000
+Found unsolvable row 728: 1.000000x774 ± -1.000000x1212 ± (others?) = 97.000000
+Found unsolvable row 729: 1.000000x775 ± -1.000000x1213 ± (others?) = 305.000000
+Found unsolvable row 730: 1.000000x776 ± 2.000000x1574 ± (others?) = 96724.000000
+Found unsolvable row 731: 1.000000x777 ± 2.000000x1575 ± (others?) = 71122.000000
+Found unsolvable row 738: 1.000000x784 ± 1.000000x1728 ± (others?) = 22354.000000
+Found unsolvable row 739: 1.000000x785 ± 1.000000x1729 ± (others?) = 40608.000000
+Found unsolvable row 740: 1.000000x786 ± -2.000000x1212 ± (others?) = -12337.000000
+Found unsolvable row 741: 1.000000x787 ± -2.000000x1213 ± (others?) = -19407.000000
+Found unsolvable row 744: 1.000000x790 ± -1.000000x1322 ± (others?) = -9.000000
+Found unsolvable row 745: 1.000000x791 ± -1.000000x1323 ± (others?) = 276.000000
+Found unsolvable row 746: 1.000000x792 ± -1.000000x1322 ± (others?) = -3.000000
+Found unsolvable row 747: 1.000000x793 ± -1.000000x1323 ± (others?) = 172.000000
+Found unsolvable row 756: 1.000000x802 ± 1.000000x804 ± (others?) = -123908.000000
+Found unsolvable row 757: 1.000000x803 ± 1.000000x805 ± (others?) = -204144.000000
+Found unsolvable row 758: 1.000000x806 ± -0.500000x1676 ± (others?) = 10740.500000
+Found unsolvable row 759: 1.000000x807 ± -0.500000x1677 ± (others?) = 19491.500000
+Found unsolvable row 760: 1.000000x808 ± -0.500000x1676 ± (others?) = 10697.500000
+Found unsolvable row 761: 1.000000x809 ± -0.500000x1677 ± (others?) = 19374.500000
+Found unsolvable row 770: 1.000000x818 ± 1.000000x820 ± (others?) = 24496.000000
+Found unsolvable row 771: 1.000000x819 ± 1.000000x821 ± (others?) = 40452.000000
+Found unsolvable row 772: 1.000000x822 ± 3.000000x1754 ± (others?) = 47451.000000
+Found unsolvable row 773: 1.000000x823 ± 3.000000x1755 ± (others?) = 83991.000000
+Found unsolvable row 776: 1.000000x826 ± 1.000000x828 ± (others?) = 24482.000000
+Found unsolvable row 777: 1.000000x827 ± 1.000000x829 ± (others?) = 40758.000000
+Found unsolvable row 786: 1.000000x838 ± 0.500000x1688 ± (others?) = 24767.500000
+Found unsolvable row 787: 1.000000x839 ± 0.500000x1689 ± (others?) = 40712.000000
+Found unsolvable row 788: 1.000000x840 ± 0.500000x1688 ± (others?) = 24697.500000
+Found unsolvable row 789: 1.000000x841 ± 0.500000x1689 ± (others?) = 41003.000000
+Found unsolvable row 794: 1.000000x846 ± 2.000000x1582 ± (others?) = 47632.000000
+Found unsolvable row 795: 1.000000x847 ± 2.000000x1583 ± (others?) = 79004.000000
+Found unsolvable row 796: 1.000000x848 ± 2.000000x1582 ± (others?) = 47745.000000
+Found unsolvable row 797: 1.000000x849 ± 2.000000x1583 ± (others?) = 79057.000000
+Found unsolvable row 798: 1.000000x850 ± 1.000000x1786 ± (others?) = 23858.000000
+Found unsolvable row 799: 1.000000x851 ± 1.000000x1787 ± (others?) = 40942.000000
+Found unsolvable row 800: 1.000000x852 ± 1.000000x854 ± (others?) = 47716.000000
+Found unsolvable row 801: 1.000000x853 ± 1.000000x855 ± (others?) = 81884.000000
+Found unsolvable row 804: 1.000000x858 ± 1.000000x860 ± (others?) = 24414.000000
+Found unsolvable row 805: 1.000000x859 ± 1.000000x861 ± (others?) = 38928.000000
+Found unsolvable row 812: 1.000000x868 ± -1.000000x1630 ± (others?) = 261.000000
+Found unsolvable row 813: 1.000000x869 ± -1.000000x1631 ± (others?) = 121.000000
+Found unsolvable row 814: 1.000000x870 ± 1.000000x1630 ± (others?) = 24723.000000
+Found unsolvable row 815: 1.000000x871 ± 1.000000x1631 ± (others?) = 41121.000000
+Found unsolvable row 816: 1.000000x872 ± 6.000000x1504 ± (others?) = -4930583.000000
+Found unsolvable row 817: 1.000000x873 ± 6.000000x1505 ± (others?) = -8678431.000000
+Found unsolvable row 818: 1.000000x874 ± -0.500000x878 ± (others?) = 5831.000000
+Found unsolvable row 819: 1.000000x875 ± -0.500000x879 ± (others?) = 10276.500000
+Found unsolvable row 822: 1.000000x880 ± 0.500000x1688 ± (others?) = 24755.500000
+Found unsolvable row 823: 1.000000x881 ± 0.500000x1689 ± (others?) = 40914.000000
+Found unsolvable row 824: 1.000000x882 ± 0.500000x1688 ± (others?) = 24901.500000
+Found unsolvable row 825: 1.000000x883 ± 0.500000x1689 ± (others?) = 40817.000000
+Found unsolvable row 832: 1.000000x890 ± 6.000000x1772 ± (others?) = 48482.000000
+Found unsolvable row 833: 1.000000x891 ± 6.000000x1773 ± (others?) = 77269.000000
+Found unsolvable row 834: 1.000000x892 ± 6.000000x1772 ± (others?) = 48267.000000
+Found unsolvable row 835: 1.000000x893 ± 6.000000x1773 ± (others?) = 77477.000000
+Found unsolvable row 838: 1.000000x898 ± 2.000000x1442 ± (others?) = 59084.000000
+Found unsolvable row 839: 1.000000x899 ± 2.000000x1443 ± (others?) = 43994.000000
+Found unsolvable row 840: 1.000000x900 ± -0.250000x1734 ± (others?) = 259416.500000
+Found unsolvable row 841: 1.000000x901 ± -0.250000x1735 ± (others?) = 455092.750000
+Found unsolvable row 842: 1.000000x902 ± 2.000000x1786 ± (others?) = 35642.000000
+Found unsolvable row 843: 1.000000x903 ± 2.000000x1787 ± (others?) = 61452.000000
+Found unsolvable row 844: 1.000000x904 ± 2.000000x1786 ± (others?) = 35589.000000
+Found unsolvable row 845: 1.000000x905 ± 2.000000x1787 ± (others?) = 61449.000000
+Found unsolvable row 846: 1.000000x906 ± 1.000000x1182 ± (others?) = 96424.000000
+Found unsolvable row 847: 1.000000x907 ± 1.000000x1183 ± (others?) = 154600.000000
+Found unsolvable row 852: 1.000000x912 ± 1.000000x1412 ± (others?) = 25560.000000
+Found unsolvable row 853: 1.000000x913 ± 1.000000x1413 ± (others?) = 39326.000000
+Found unsolvable row 854: 1.000000x914 ± 1.000000x1412 ± (others?) = 25309.000000
+Found unsolvable row 855: 1.000000x915 ± 1.000000x1413 ± (others?) = 39577.000000
+Found unsolvable row 856: 1.000000x916 ± 1.000000x1182 ± (others?) = 96347.000000
+Found unsolvable row 857: 1.000000x917 ± 1.000000x1183 ± (others?) = 154610.000000
+Found unsolvable row 858: 1.000000x918 ± 0.125000x1582 ± (others?) = 149791.875000
+Found unsolvable row 859: 1.000000x919 ± 0.125000x1583 ± (others?) = 259446.750000
+Found unsolvable row 860: 1.000000x920 ± 0.125000x1582 ± (others?) = 149975.875000
+Found unsolvable row 861: 1.000000x921 ± 0.125000x1583 ± (others?) = 259250.750000
+Found unsolvable row 864: 1.000000x924 ± -0.500000x928 ± (others?) = 5831.000000
+Found unsolvable row 865: 1.000000x925 ± -0.500000x929 ± (others?) = 10276.500000
+Found unsolvable row 878: 1.000000x940 ± 2.000000x1470 ± (others?) = 46532.000000
+Found unsolvable row 879: 1.000000x941 ± 2.000000x1471 ± (others?) = 81978.000000
+Found unsolvable row 884: 1.000000x946 ± -0.500000x1724 ± (others?) = 5347.000000
+Found unsolvable row 885: 1.000000x947 ± -0.500000x1725 ± (others?) = 10179.500000
+Found unsolvable row 886: 1.000000x948 ± 2.000000x1734 ± (others?) = 34527.000000
+Found unsolvable row 887: 1.000000x949 ± 2.000000x1735 ± (others?) = 61857.000000
+Found unsolvable row 888: 1.000000x950 ± 2.000000x1734 ± (others?) = 34529.000000
+Found unsolvable row 889: 1.000000x951 ± 2.000000x1735 ± (others?) = 62138.000000
+Found unsolvable row 894: 1.000000x956 ± 1.000000x974 ± (others?) = -3320944.000000
+Found unsolvable row 895: 1.000000x957 ± 1.000000x975 ± (others?) = -5841548.000000
+Found unsolvable row 896: 1.000000x958 ± 1.000000x960 ± (others?) = 24756.000000
+Found unsolvable row 897: 1.000000x959 ± 1.000000x961 ± (others?) = 39468.000000
+Found unsolvable row 900: 1.000000x964 ± -1.000000x1762 ± (others?) = 345.000000
+Found unsolvable row 901: 1.000000x965 ± -1.000000x1763 ± (others?) = 44.000000
+Found unsolvable row 910: 1.000000x976 ± 2.000000x1778 ± (others?) = 36108.000000
+Found unsolvable row 911: 1.000000x977 ± 2.000000x1779 ± (others?) = 60740.000000
+Found unsolvable row 912: 1.000000x978 ± -0.500000x980 ± (others?) = 19198.000000
+Found unsolvable row 913: 1.000000x979 ± -0.500000x981 ± (others?) = 36156.250000
+Found unsolvable row 916: 1.000000x984 ± -0.500000x988 ± (others?) = 6030.500000
+Found unsolvable row 917: 1.000000x985 ± -0.500000x989 ± (others?) = 9516.500000
+Found unsolvable row 920: 1.000000x990 ± -0.500000x992 ± (others?) = 11929.000000
+Found unsolvable row 921: 1.000000x991 ± -0.500000x993 ± (others?) = 20471.000000
+Found unsolvable row 922: 1.000000x994 ± -0.500000x996 ± (others?) = 5858.500000
+Found unsolvable row 923: 1.000000x995 ± -0.500000x997 ± (others?) = 9514.000000
+Found unsolvable row 926: 1.000000x1000 ± 1.000000x1436 ± (others?) = 47716.000000
+Found unsolvable row 927: 1.000000x1001 ± 1.000000x1437 ± (others?) = 81884.000000
+Found unsolvable row 928: 1.000000x1002 ± 1.000000x1436 ± (others?) = 47729.000000
+Found unsolvable row 929: 1.000000x1003 ± 1.000000x1437 ± (others?) = 82047.000000
+Found unsolvable row 934: 1.000000x1008 ± 0.500000x1734 ± (others?) = 17006.000000
+Found unsolvable row 935: 1.000000x1009 ± 0.500000x1735 ± (others?) = 30670.500000
+Found unsolvable row 936: 1.000000x1010 ± 14.000000x1750 ± (others?) = 430412.000000
+Found unsolvable row 937: 1.000000x1011 ± 14.000000x1751 ± (others?) = 756450.000000
+Found unsolvable row 938: 1.000000x1012 ± 1.000000x1734 ± (others?) = -396400.000000
+Found unsolvable row 939: 1.000000x1013 ± 1.000000x1735 ± (others?) = -695109.000000
+Found unsolvable row 940: 1.000000x1014 ± 0.500000x1734 ± (others?) = 16960.000000
+Found unsolvable row 941: 1.000000x1015 ± 0.500000x1735 ± (others?) = 30372.500000
+Found unsolvable row 948: 1.000000x1022 ± -1.000000x1786 ± (others?) = 444.000000
+Found unsolvable row 949: 1.000000x1023 ± -1.000000x1787 ± (others?) = -465.000000
+Found unsolvable row 950: 1.000000x1024 ± -2.000000x1786 ± (others?) = -11607.000000
+Found unsolvable row 951: 1.000000x1025 ± -2.000000x1787 ± (others?) = -20704.000000
+Found unsolvable row 952: 1.000000x1026 ± 1.000000x1776 ± (others?) = 24210.000000
+Found unsolvable row 953: 1.000000x1027 ± 1.000000x1777 ± (others?) = 40948.000000
+Found unsolvable row 954: 1.000000x1028 ± 1.000000x1776 ± (others?) = 24222.000000
+Found unsolvable row 955: 1.000000x1029 ± 1.000000x1777 ± (others?) = 40819.000000
+Found unsolvable row 956: 1.000000x1030 ± -0.500000x1032 ± (others?) = 17821.000000
+Found unsolvable row 957: 1.000000x1031 ± -0.500000x1033 ± (others?) = 30726.000000
+Found unsolvable row 958: 1.000000x1034 ± -1.000000x1688 ± (others?) = -1678.000000
+Found unsolvable row 959: 1.000000x1035 ± -1.000000x1689 ± (others?) = 112.000000
+Found unsolvable row 960: 1.000000x1036 ± -0.500000x1040 ± (others?) = 12479.750000
+Found unsolvable row 961: 1.000000x1037 ± -0.500000x1041 ± (others?) = 20322.500000
+Found unsolvable row 962: 1.000000x1038 ± 0.500000x1688 ± (others?) = 24959.500000
+Found unsolvable row 963: 1.000000x1039 ± 0.500000x1689 ± (others?) = 40645.000000
+Found unsolvable row 970: 1.000000x1048 ± -3.000000x1504 ± (others?) = 2484030.000000
+Found unsolvable row 971: 1.000000x1049 ± -3.000000x1505 ± (others?) = 4370886.000000
+Found unsolvable row 974: 1.000000x1052 ± 0.500000x1676 ± (others?) = 11550.500000
+Found unsolvable row 975: 1.000000x1053 ± 0.500000x1677 ± (others?) = 21069.500000
+Found unsolvable row 978: 1.000000x1056 ± 1.000000x1778 ± (others?) = 24533.000000
+Found unsolvable row 979: 1.000000x1057 ± 1.000000x1779 ± (others?) = 40430.000000
+Found unsolvable row 980: 1.000000x1058 ± 1.000000x1364 ± (others?) = 48681.000000
+Found unsolvable row 981: 1.000000x1059 ± 1.000000x1365 ± (others?) = 80718.000000
+Found unsolvable row 982: 1.000000x1060 ± -1.000000x1364 ± (others?) = 385.000000
+Found unsolvable row 983: 1.000000x1061 ± -1.000000x1365 ± (others?) = 142.000000
+Found unsolvable row 986: 1.000000x1064 ± -0.500000x1068 ± (others?) = 5831.500000
+Found unsolvable row 987: 1.000000x1065 ± -0.500000x1069 ± (others?) = 10509.000000
+Found unsolvable row 992: 1.000000x1072 ± 1.000000x1586 ± (others?) = 25024.000000
+Found unsolvable row 993: 1.000000x1073 ± 1.000000x1587 ± (others?) = 39688.000000
+Found unsolvable row 994: 1.000000x1074 ± -0.500000x1076 ± (others?) = 17794.500000
+Found unsolvable row 995: 1.000000x1075 ± -0.500000x1077 ± (others?) = 30724.500000
+Found unsolvable row 1002: 1.000000x1084 ± 1.000000x1782 ± (others?) = 23084.000000
+Found unsolvable row 1003: 1.000000x1085 ± 1.000000x1783 ± (others?) = 41418.000000
+Found unsolvable row 1004: 1.000000x1086 ± 1.000000x1782 ± (others?) = 23208.000000
+Found unsolvable row 1005: 1.000000x1087 ± 1.000000x1783 ± (others?) = 41406.000000
+Found unsolvable row 1006: 1.000000x1088 ± 1.000000x1582 ± (others?) = 24090.000000
+Found unsolvable row 1007: 1.000000x1089 ± 1.000000x1583 ± (others?) = 39467.000000
+Found unsolvable row 1008: 1.000000x1090 ± 1.000000x1582 ± (others?) = 23977.000000
+Found unsolvable row 1009: 1.000000x1091 ± 1.000000x1583 ± (others?) = 39592.000000
+Found unsolvable row 1010: 1.000000x1092 ± 14.000000x1750 ± (others?) = 430523.000000
+Found unsolvable row 1011: 1.000000x1093 ± 14.000000x1751 ± (others?) = 756481.000000
+Found unsolvable row 1012: 1.000000x1094 ± 1.000000x1096 ± (others?) = -539872.000000
+Found unsolvable row 1013: 1.000000x1095 ± 1.000000x1097 ± (others?) = -969145.000000
+Found unsolvable row 1014: 1.000000x1098 ± 12.000000x1772 ± (others?) = 84389.000000
+Found unsolvable row 1015: 1.000000x1099 ± 12.000000x1773 ± (others?) = 135645.000000
+Found unsolvable row 1016: 1.000000x1100 ± -1.000000x1648 ± (others?) = -40.000000
+Found unsolvable row 1017: 1.000000x1101 ± -1.000000x1649 ± (others?) = -239.000000
+Found unsolvable row 1018: 1.000000x1102 ± 1.000000x1648 ± (others?) = 168818.000000
+Found unsolvable row 1019: 1.000000x1103 ± 1.000000x1649 ± (others?) = 271529.000000
+Found unsolvable row 1020: 1.000000x1104 ± 0.250000x1624 ± (others?) = 14626.250000
+Found unsolvable row 1021: 1.000000x1105 ± 0.250000x1625 ± (others?) = 25382.500000
+Found unsolvable row 1022: 1.000000x1106 ± 0.250000x1624 ± (others?) = 14197.250000
+Found unsolvable row 1023: 1.000000x1107 ± 0.250000x1625 ± (others?) = 25282.500000
+Found unsolvable row 1024: 1.000000x1108 ± -0.500000x1112 ± (others?) = 6023.500000
+Found unsolvable row 1025: 1.000000x1109 ± -0.500000x1113 ± (others?) = 9831.500000
+Found unsolvable row 1032: 1.000000x1118 ± -0.500000x1122 ± (others?) = 6120.500000
+Found unsolvable row 1033: 1.000000x1119 ± -0.500000x1123 ± (others?) = 10189.500000
+Found unsolvable row 1036: 1.000000x1124 ± 1.000000x1764 ± (others?) = 37591.000000
+Found unsolvable row 1037: 1.000000x1125 ± 1.000000x1765 ± (others?) = 28667.000000
+Found unsolvable row 1038: 1.000000x1126 ± -56.000000x1596 ± (others?) = -1848617.000000
+Found unsolvable row 1039: 1.000000x1127 ± -56.000000x1597 ± (others?) = -1392536.000000
+Found unsolvable row 1044: 1.000000x1132 ± 1.000000x1364 ± (others?) = 48296.000000
+Found unsolvable row 1045: 1.000000x1133 ± 1.000000x1365 ± (others?) = 80576.000000
+Found unsolvable row 1046: 1.000000x1134 ± 0.250000x1582 ± (others?) = 39701.250000
+Found unsolvable row 1047: 1.000000x1135 ± 0.250000x1583 ± (others?) = 64135.750000
+Found unsolvable row 1048: 1.000000x1136 ± 0.500000x1582 ± (others?) = 68278.500000
+Found unsolvable row 1049: 1.000000x1137 ± 0.500000x1583 ± (others?) = 108049.500000
+Found unsolvable row 1054: 1.000000x1142 ± 2.000000x1700 ± (others?) = 59887.000000
+Found unsolvable row 1055: 1.000000x1143 ± 2.000000x1701 ± (others?) = 43083.000000
+Found unsolvable row 1056: 1.000000x1144 ± 2.000000x1700 ± (others?) = 59752.000000
+Found unsolvable row 1057: 1.000000x1145 ± 2.000000x1701 ± (others?) = 43284.000000
+Found unsolvable row 1064: 1.000000x1152 ± 2.000000x1786 ± (others?) = 35814.000000
+Found unsolvable row 1065: 1.000000x1153 ± 2.000000x1787 ± (others?) = 61475.000000
+Found unsolvable row 1066: 1.000000x1154 ± 2.000000x1786 ± (others?) = 35642.000000
+Found unsolvable row 1067: 1.000000x1155 ± 2.000000x1787 ± (others?) = 61452.000000
+Found unsolvable row 1076: 1.000000x1164 ± -0.250000x1734 ± (others?) = 259693.500000
+Found unsolvable row 1077: 1.000000x1165 ± -0.250000x1735 ± (others?) = 455148.750000
+Found unsolvable row 1078: 1.000000x1166 ± 0.250000x1582 ± (others?) = 39606.250000
+Found unsolvable row 1079: 1.000000x1167 ± 0.250000x1583 ± (others?) = 64260.750000
+Found unsolvable row 1082: 1.000000x1170 ± 1.000000x1172 ± (others?) = 23612.000000
+Found unsolvable row 1083: 1.000000x1171 ± 1.000000x1173 ± (others?) = 41706.000000
+Found unsolvable row 1086: 1.000000x1176 ± 1.000000x1442 ± (others?) = 39596.000000
+Found unsolvable row 1087: 1.000000x1177 ± 1.000000x1443 ± (others?) = 29429.000000
+Found unsolvable row 1088: 1.000000x1178 ± 1.000000x1442 ± (others?) = 39290.000000
+Found unsolvable row 1089: 1.000000x1179 ± 1.000000x1443 ± (others?) = 29498.000000
+Found unsolvable row 1090: 1.000000x1180 ± 6.000000x1772 ± (others?) = 48212.000000
+Found unsolvable row 1091: 1.000000x1181 ± 6.000000x1773 ± (others?) = 77300.000000
+Found unsolvable row 1092: 1.000000x1184 ± 1.000000x1394 ± (others?) = 930636.000000
+Found unsolvable row 1093: 1.000000x1185 ± 1.000000x1395 ± (others?) = 1637738.000000
+Found unsolvable row 1094: 1.000000x1186 ± 1.000000x1394 ± (others?) = 930672.000000
+Found unsolvable row 1095: 1.000000x1187 ± 1.000000x1395 ± (others?) = 1637819.000000
+Found unsolvable row 1096: 1.000000x1188 ± 3.500000x1596 ± (others?) = 1337872.375000
+Found unsolvable row 1097: 1.000000x1189 ± 3.500000x1597 ± (others?) = 988798.000000
+Found unsolvable row 1098: 1.000000x1190 ± 3.500000x1596 ± (others?) = 1337995.375000
+Found unsolvable row 1099: 1.000000x1191 ± 3.500000x1597 ± (others?) = 988812.000000
+Found unsolvable row 1100: 1.000000x1192 ± 2.000000x1748 ± (others?) = 57472.000000
+Found unsolvable row 1101: 1.000000x1193 ± 2.000000x1749 ± (others?) = 43020.000000
+Found unsolvable row 1102: 1.000000x1194 ± 2.000000x1748 ± (others?) = 57692.000000
+Found unsolvable row 1103: 1.000000x1195 ± 2.000000x1749 ± (others?) = 42977.000000
+Found unsolvable row 1110: 1.000000x1202 ± 1.000000x1204 ± (others?) = 24196.000000
+Found unsolvable row 1111: 1.000000x1203 ± 1.000000x1205 ± (others?) = 41084.000000
+Found unsolvable row 1112: 1.000000x1206 ± 6.000000x1448 ± (others?) = 291918.000000
+Found unsolvable row 1113: 1.000000x1207 ± 6.000000x1449 ± (others?) = 525831.500000
+Found unsolvable row 1122: 1.000000x1220 ± -2.000000x1284 ± (others?) = -930558.000000
+Found unsolvable row 1123: 1.000000x1221 ± -2.000000x1285 ± (others?) = -1637407.000000
+Found unsolvable row 1124: 1.000000x1222 ± -2.000000x1470 ± (others?) = -21922.000000
+Found unsolvable row 1125: 1.000000x1223 ± -2.000000x1471 ± (others?) = -41822.000000
+Found unsolvable row 1126: 1.000000x1224 ± 6.000000x1536 ± (others?) = 83911.000000
+Found unsolvable row 1127: 1.000000x1225 ± 6.000000x1537 ± (others?) = 142431.000000
+Found unsolvable row 1130: 1.000000x1228 ± -1.000000x1230 ± (others?) = -173.000000
+Found unsolvable row 1131: 1.000000x1229 ± -1.000000x1231 ± (others?) = 78.000000
+Found unsolvable row 1138: 1.000000x1238 ± 6.000000x1772 ± (others?) = 48367.000000
+Found unsolvable row 1139: 1.000000x1239 ± 6.000000x1773 ± (others?) = 77461.000000
+Found unsolvable row 1140: 1.000000x1242 ± 1.000000x1470 ± (others?) = 34065.000000
+Found unsolvable row 1141: 1.000000x1243 ± 1.000000x1471 ± (others?) = 61873.000000
+Found unsolvable row 1142: 1.000000x1244 ± 1.000000x1470 ± (others?) = 34019.000000
+Found unsolvable row 1143: 1.000000x1245 ± 1.000000x1471 ± (others?) = 61774.000000
+Found unsolvable row 1148: 1.000000x1250 ± 14.000000x1750 ± (others?) = 430523.000000
+Found unsolvable row 1149: 1.000000x1251 ± 14.000000x1751 ± (others?) = 756481.000000
+Found unsolvable row 1150: 1.000000x1252 ± -14.000000x1750 ± (others?) = -405705.000000
+Found unsolvable row 1151: 1.000000x1253 ± -14.000000x1751 ± (others?) = -714379.000000
+Found unsolvable row 1152: 1.000000x1254 ± -3.000000x1448 ± (others?) = -115719.000000
+Found unsolvable row 1153: 1.000000x1255 ± -3.000000x1449 ± (others?) = -206060.000000
+Found unsolvable row 1154: 1.000000x1256 ± -2.000000x1284 ± (others?) = -930668.000000
+Found unsolvable row 1155: 1.000000x1257 ± -2.000000x1285 ± (others?) = -1637425.000000
+Found unsolvable row 1162: 1.000000x1264 ± 1.000000x1384 ± (others?) = 24548.000000
+Found unsolvable row 1163: 1.000000x1265 ± 1.000000x1385 ± (others?) = 39731.000000
+Found unsolvable row 1164: 1.000000x1266 ± -1.000000x1384 ± (others?) = 132.000000
+Found unsolvable row 1165: 1.000000x1267 ± -1.000000x1385 ± (others?) = -179.000000
+Found unsolvable row 1168: 1.000000x1270 ± 1.000000x1444 ± (others?) = 97284.000000
+Found unsolvable row 1169: 1.000000x1271 ± 1.000000x1445 ± (others?) = 154478.000000
+Found unsolvable row 1170: 1.000000x1274 ± 1.000000x1520 ± (others?) = 22058.000000
+Found unsolvable row 1171: 1.000000x1275 ± 1.000000x1521 ± (others?) = 41170.000000
+Found unsolvable row 1172: 1.000000x1276 ± 1.000000x1520 ± (others?) = 22003.000000
+Found unsolvable row 1173: 1.000000x1277 ± 1.000000x1521 ± (others?) = 41176.000000
+Found unsolvable row 1174: 1.000000x1278 ± 0.125000x1582 ± (others?) = 149791.875000
+Found unsolvable row 1175: 1.000000x1279 ± 0.125000x1583 ± (others?) = 259446.750000
+Found unsolvable row 1180: 1.000000x1286 ± 1.000000x1718 ± (others?) = 930668.000000
+Found unsolvable row 1181: 1.000000x1287 ± 1.000000x1719 ± (others?) = 1637425.000000
+Found unsolvable row 1184: 1.000000x1290 ± -0.250000x1734 ± (others?) = 259693.500000
+Found unsolvable row 1185: 1.000000x1291 ± -0.250000x1735 ± (others?) = 455148.750000
+Found unsolvable row 1186: 1.000000x1292 ± -0.500000x1734 ± (others?) = 54037.000000
+Found unsolvable row 1187: 1.000000x1293 ± -0.500000x1735 ± (others?) = 91741.500000
+Found unsolvable row 1188: 1.000000x1294 ± 14.000000x1750 ± (others?) = 465350.000000
+Found unsolvable row 1189: 1.000000x1295 ± 14.000000x1751 ± (others?) = 818556.000000
+Found unsolvable row 1190: 1.000000x1296 ± -2.000000x1558 ± (others?) = -61954.000000
+Found unsolvable row 1191: 1.000000x1297 ± -2.000000x1559 ± (others?) = -102072.000000
+Found unsolvable row 1192: 1.000000x1298 ± -1.000000x1394 ± (others?) = 36.000000
+Found unsolvable row 1193: 1.000000x1299 ± -1.000000x1395 ± (others?) = 81.000000
+Found unsolvable row 1198: 1.000000x1304 ± 2.000000x1582 ± (others?) = 35787.000000
+Found unsolvable row 1199: 1.000000x1305 ± 2.000000x1583 ± (others?) = 59515.000000
+Found unsolvable row 1200: 1.000000x1306 ± 1.000000x1700 ± (others?) = 39853.000000
+Found unsolvable row 1201: 1.000000x1307 ± 1.000000x1701 ± (others?) = 28661.000000
+Found unsolvable row 1206: 1.000000x1312 ± 1.000000x1314 ± (others?) = 24306.000000
+Found unsolvable row 1207: 1.000000x1313 ± 1.000000x1315 ± (others?) = 41522.000000
+Found unsolvable row 1210: 1.000000x1318 ± -2.000000x1786 ± (others?) = -11641.000000
+Found unsolvable row 1211: 1.000000x1319 ± -2.000000x1787 ± (others?) = -20844.000000
+Found unsolvable row 1212: 1.000000x1320 ± -2.000000x1562 ± (others?) = -15921.000000
+Found unsolvable row 1213: 1.000000x1321 ± -2.000000x1563 ± (others?) = -31611.500000
+Found unsolvable row 1214: 1.000000x1324 ± 7.000000x1750 ± (others?) = 238834.000000
+Found unsolvable row 1215: 1.000000x1325 ± 7.000000x1751 ± (others?) = 419995.000000
+Found unsolvable row 1216: 1.000000x1326 ± 7.000000x1750 ± (others?) = 238664.000000
+Found unsolvable row 1217: 1.000000x1327 ± 7.000000x1751 ± (others?) = 420010.000000
+Found unsolvable row 1220: 1.000000x1330 ± -2.000000x1408 ± (others?) = -28.000000
+Found unsolvable row 1221: 1.000000x1331 ± -2.000000x1409 ± (others?) = 218.000000
+Found unsolvable row 1224: 1.000000x1334 ± -4.000000x1408 ± (others?) = -12209.000000
+Found unsolvable row 1225: 1.000000x1335 ± -4.000000x1409 ± (others?) = -20325.000000
+Found unsolvable row 1226: 1.000000x1336 ± 2.000000x1470 ± (others?) = 46532.000000
+Found unsolvable row 1227: 1.000000x1337 ± 2.000000x1471 ± (others?) = 81978.000000
+Found unsolvable row 1228: 1.000000x1338 ± 2.000000x1470 ± (others?) = 46566.000000
+Found unsolvable row 1229: 1.000000x1339 ± 2.000000x1471 ± (others?) = 81841.000000
+Found unsolvable row 1230: 1.000000x1340 ± 0.500000x1724 ± (others?) = 17829.000000
+Found unsolvable row 1231: 1.000000x1341 ± 0.500000x1725 ± (others?) = 31456.500000
+Found unsolvable row 1234: 1.000000x1344 ± -2.000000x1562 ± (others?) = -15748.000000
+Found unsolvable row 1235: 1.000000x1345 ± -2.000000x1563 ± (others?) = -31689.500000
+Found unsolvable row 1244: 1.000000x1354 ± 1.000000x1356 ± (others?) = 113602.000000
+Found unsolvable row 1245: 1.000000x1355 ± 1.000000x1357 ± (others?) = 205996.000000
+Found unsolvable row 1250: 1.000000x1362 ± 1.000000x1778 ± (others?) = 24148.000000
+Found unsolvable row 1251: 1.000000x1363 ± 1.000000x1779 ± (others?) = 40288.000000
+Found unsolvable row 1254: 1.000000x1368 ± -0.500000x1620 ± (others?) = 11434.000000
+Found unsolvable row 1255: 1.000000x1369 ± -0.500000x1621 ± (others?) = 19909.000000
+Found unsolvable row 1258: 1.000000x1372 ± -1.000000x1782 ± (others?) = -124.000000
+Found unsolvable row 1259: 1.000000x1373 ± -1.000000x1783 ± (others?) = 12.000000
+Found unsolvable row 1260: 1.000000x1374 ± 14.000000x1610 ± (others?) = 294822.000000
+Found unsolvable row 1261: 1.000000x1375 ± 14.000000x1611 ± (others?) = 215103.000000
+Found unsolvable row 1262: 1.000000x1376 ± 28.000000x1610 ± (others?) = 570284.000000
+Found unsolvable row 1263: 1.000000x1377 ± 28.000000x1611 ± (others?) = 415827.000000
+Found unsolvable row 1268: 1.000000x1382 ± 1.000000x1384 ± (others?) = 24416.000000
+Found unsolvable row 1269: 1.000000x1383 ± 1.000000x1385 ± (others?) = 39910.000000
+Found unsolvable row 1278: 1.000000x1396 ± 6.000000x1754 ± (others?) = 88560.500000
+Found unsolvable row 1279: 1.000000x1397 ± 6.000000x1755 ± (others?) = 157484.000000
+Found unsolvable row 1280: 1.000000x1398 ± 6.000000x1754 ± (others?) = 88666.500000
+Found unsolvable row 1281: 1.000000x1399 ± 6.000000x1755 ± (others?) = 157261.000000
+Found unsolvable row 1286: 1.000000x1404 ± 1.000000x1406 ± (others?) = 24756.000000
+Found unsolvable row 1287: 1.000000x1405 ± 1.000000x1407 ± (others?) = 39468.000000
+Found unsolvable row 1288: 1.000000x1410 ± -1.000000x1412 ± (others?) = -251.000000
+Found unsolvable row 1289: 1.000000x1411 ± -1.000000x1413 ± (others?) = 251.000000
+Found unsolvable row 1290: 1.000000x1414 ± 0.500000x1676 ± (others?) = 11593.500000
+Found unsolvable row 1291: 1.000000x1415 ± 0.500000x1677 ± (others?) = 21186.500000
+Found unsolvable row 1292: 2.000000x1418 ± 0.250000x1624 ± (others?) = 28033.250000
+Found unsolvable row 1293: 2.000000x1419 ± 0.250000x1625 ± (others?) = 45906.500000
+Found unsolvable row 1298: 1.000000x1424 ± -1.000000x1534 ± (others?) = 74362.000000
+Found unsolvable row 1299: 1.000000x1425 ± -1.000000x1535 ± (others?) = 114348.000000
+Found unsolvable row 1300: 1.000000x1426 ± 2.000000x1734 ± (others?) = 34535.000000
+Found unsolvable row 1301: 1.000000x1427 ± 2.000000x1735 ± (others?) = 62034.000000
+Found unsolvable row 1304: 1.000000x1430 ± 0.250000x1624 ± (others?) = 14197.250000
+Found unsolvable row 1305: 1.000000x1431 ± 0.250000x1625 ± (others?) = 25282.500000
+Found unsolvable row 1306: 1.000000x1432 ± 1.000000x1786 ± (others?) = 23871.000000
+Found unsolvable row 1307: 1.000000x1433 ± 1.000000x1787 ± (others?) = 41105.000000
+Found unsolvable row 1308: 1.000000x1434 ± -1.000000x1436 ± (others?) = 13.000000
+Found unsolvable row 1309: 1.000000x1435 ± -1.000000x1437 ± (others?) = 163.000000
+Found unsolvable row 1312: 1.000000x1440 ± 1.000000x1442 ± (others?) = 39409.000000
+Found unsolvable row 1313: 1.000000x1441 ± 1.000000x1443 ± (others?) = 29196.000000
+Found unsolvable row 1318: 4.000000x1448 ± 8.000000x1470 ± (others?) = 183900.000000
+Found unsolvable row 1319: 4.000000x1449 ± 8.000000x1471 ± (others?) = 329876.000000
+Found unsolvable row 1320: 1.000000x1450 ± 31.000000x1802 ± (others?) = 620275.000000
+Found unsolvable row 1321: 1.000000x1451 ± 31.000000x1803 ± (others?) = 457494.000000
+Found unsolvable row 1322: 1.000000x1452 ± 0.250000x1582 ± (others?) = 299451.750000
+Found unsolvable row 1323: 1.000000x1453 ± 0.250000x1583 ± (others?) = 519110.500000
+Found unsolvable row 1324: 1.000000x1454 ± 0.250000x1582 ± (others?) = 299583.750000
+Found unsolvable row 1325: 1.000000x1455 ± 0.250000x1583 ± (others?) = 518893.500000
+Found unsolvable row 1326: 1.000000x1456 ± -4.000000x1786 ± (others?) = -35061.000000
+Found unsolvable row 1327: 1.000000x1457 ± -4.000000x1787 ± (others?) = -61816.000000
+Found unsolvable row 1328: 1.000000x1458 ± -4.000000x1786 ± (others?) = -35166.000000
+Found unsolvable row 1329: 1.000000x1459 ± -4.000000x1787 ± (others?) = -61742.000000
+Found unsolvable row 1330: 1.000000x1460 ± 1.000000x1582 ± (others?) = 24108.000000
+Found unsolvable row 1331: 1.000000x1461 ± 1.000000x1583 ± (others?) = 39355.000000
+Found unsolvable row 1336: 1.000000x1466 ± 3.000000x1754 ± (others?) = 47226.000000
+Found unsolvable row 1337: 1.000000x1467 ± 3.000000x1755 ± (others?) = 83919.000000
+Found unsolvable row 1340: 2.000000x1470 ± 1.000000x1562 ± (others?) = 34065.000000
+Found unsolvable row 1341: 2.000000x1471 ± 1.000000x1563 ± (others?) = 61873.000000
+Found unsolvable row 1346: 1.000000x1476 ± 14.000000x1750 ± (others?) = 430368.000000
+Found unsolvable row 1347: 1.000000x1477 ± 14.000000x1751 ± (others?) = 756560.000000
+Found unsolvable row 1356: 1.000000x1486 ± 3.000000x1754 ± (others?) = 47132.000000
+Found unsolvable row 1357: 1.000000x1487 ± 3.000000x1755 ± (others?) = 84164.000000
+Found unsolvable row 1358: 1.000000x1488 ± 0.500000x1688 ± (others?) = 24755.500000
+Found unsolvable row 1359: 1.000000x1489 ± 0.500000x1689 ± (others?) = 40914.000000
+Found unsolvable row 1362: 1.000000x1492 ± 0.500000x1688 ± (others?) = 24802.500000
+Found unsolvable row 1363: 1.000000x1493 ± 0.500000x1689 ± (others?) = 40947.000000
+Found unsolvable row 1364: 1.000000x1494 ± 1.000000x1496 ± (others?) = 24122.000000
+Found unsolvable row 1365: 1.000000x1495 ± 1.000000x1497 ± (others?) = 38066.000000
+Found unsolvable row 1368: 1.000000x1500 ± 1.000000x1502 ± (others?) = 23962.000000
+Found unsolvable row 1369: 1.000000x1501 ± 1.000000x1503 ± (others?) = 40976.000000
+Found unsolvable row 1370: 4.000000x1504 ± -112.000000x1750 ± (others?) = -3295440.000000
+Found unsolvable row 1371: 4.000000x1505 ± -112.000000x1751 ± (others?) = -5799644.000000
+Found unsolvable row 1382: 1.000000x1518 ± -1.000000x1520 ± (others?) = -55.000000
+Found unsolvable row 1383: 1.000000x1519 ± -1.000000x1521 ± (others?) = 6.000000
+Found unsolvable row 1384: 1.000000x1522 ± 14.000000x1596 ± (others?) = 495624.000000
+Found unsolvable row 1385: 1.000000x1523 ± 14.000000x1597 ± (others?) = 373416.000000
+Found unsolvable row 1400: 1.000000x1540 ± 12.000000x1754 ± (others?) = 153149.000000
+Found unsolvable row 1401: 1.000000x1541 ± 12.000000x1755 ± (others?) = 273750.000000
+Found unsolvable row 1402: 1.000000x1542 ± 1.000000x1796 ± (others?) = 24184.000000
+Found unsolvable row 1403: 1.000000x1543 ± 1.000000x1797 ± (others?) = 40772.000000
+Found unsolvable row 1404: 1.000000x1544 ± -2.000000x1562 ± (others?) = -15767.000000
+Found unsolvable row 1405: 1.000000x1545 ± -2.000000x1563 ± (others?) = -31936.500000
+Found unsolvable row 1406: 1.000000x1546 ± 2.000000x1624 ± (others?) = 45716.000000
+Found unsolvable row 1407: 1.000000x1547 ± 2.000000x1625 ± (others?) = 81200.000000
+Found unsolvable row 1408: 1.000000x1548 ± 1.000000x1646 ± (others?) = 23143.000000
+Found unsolvable row 1409: 1.000000x1549 ± 1.000000x1647 ± (others?) = 40437.000000
+Found unsolvable row 1414: 1.000000x1554 ± -1.000000x1606 ± (others?) = -132.000000
+Found unsolvable row 1415: 1.000000x1555 ± -1.000000x1607 ± (others?) = 217.000000
+Found unsolvable row 1418: 2.000000x1558 ± 4.000000x1688 ± (others?) = 75002.000000
+Found unsolvable row 1419: 2.000000x1559 ± 4.000000x1689 ± (others?) = 122578.000000
+Found unsolvable row 1434: 2.000000x1574 ± 2.000000x1748 ± (others?) = 77130.000000
+Found unsolvable row 1435: 2.000000x1575 ± 2.000000x1749 ± (others?) = 56952.000000
+Found unsolvable row 1442: 1.000000x1584 ± -1.000000x1586 ± (others?) = -34.000000
+Found unsolvable row 1443: 1.000000x1585 ± -1.000000x1587 ± (others?) = -140.000000
+Found unsolvable row 1448: 1.000000x1592 ± 1.000000x1648 ± (others?) = 168858.000000
+Found unsolvable row 1449: 1.000000x1593 ± 1.000000x1649 ± (others?) = 271768.000000
+Found unsolvable row 1450: 1.000000x1594 ± 3.500000x1596 ± (others?) = 1337983.375000
+Found unsolvable row 1451: 1.000000x1595 ± 3.500000x1597 ± (others?) = 988659.000000
+Found unsolvable row 1452: 8.000000x1596 ± 4.000000x1748 ± (others?) = 266938.000000
+Found unsolvable row 1453: 8.000000x1597 ± 4.000000x1749 ± (others?) = 200976.000000
+Found unsolvable row 1456: 1.000000x1600 ± -0.500000x1602 ± (others?) = 6039.500000
+Found unsolvable row 1457: 1.000000x1601 ± -0.500000x1603 ± (others?) = 10216.500000
+Found unsolvable row 1468: 1.000000x1616 ± -0.500000x1620 ± (others?) = 11344.000000
+Found unsolvable row 1469: 1.000000x1617 ± -0.500000x1621 ± (others?) = 19992.000000
+Found unsolvable row 1470: 1.000000x1618 ± 1.000000x1738 ± (others?) = 22688.000000
+Found unsolvable row 1471: 1.000000x1619 ± 1.000000x1739 ± (others?) = 39984.000000
+Found unsolvable row 1472: 1.000000x1622 ± 1.000000x1624 ± (others?) = 22858.000000
+Found unsolvable row 1473: 1.000000x1623 ± 1.000000x1625 ± (others?) = 40600.000000
+Found unsolvable row 1478: 1.000000x1628 ± 1.000000x1630 ± (others?) = 24462.000000
+Found unsolvable row 1479: 1.000000x1629 ± 1.000000x1631 ± (others?) = 41000.000000
+Found unsolvable row 1484: 1.000000x1636 ± 1.500000x1754 ± (others?) = 29464.000000
+Found unsolvable row 1485: 1.000000x1637 ± 1.500000x1755 ± (others?) = 52082.500000
+Found unsolvable row 1486: 1.000000x1638 ± -1.000000x1718 ± (others?) = 32.000000
+Found unsolvable row 1487: 1.000000x1639 ± -1.000000x1719 ± (others?) = -313.000000
+Found unsolvable row 1488: 1.000000x1640 ± 12.000000x1754 ± (others?) = 153149.000000
+Found unsolvable row 1489: 1.000000x1641 ± 12.000000x1755 ± (others?) = 273750.000000
+Found unsolvable row 1492: 1.000000x1644 ± -1.000000x1646 ± (others?) = 101.000000
+Found unsolvable row 1493: 1.000000x1645 ± -1.000000x1647 ± (others?) = -151.000000
+Found unsolvable row 1500: 1.000000x1656 ± 1.000000x1658 ± (others?) = 34012.000000
+Found unsolvable row 1501: 1.000000x1657 ± 1.000000x1659 ± (others?) = 61341.000000
+Found unsolvable row 1504: 1.000000x1662 ± -1.000000x1676 ± (others?) = 225.000000
+Found unsolvable row 1505: 1.000000x1663 ± -1.000000x1677 ± (others?) = -103.000000
+Found unsolvable row 1506: 1.000000x1664 ± 2.000000x1786 ± (others?) = 35589.000000
+Found unsolvable row 1507: 1.000000x1665 ± 2.000000x1787 ± (others?) = 61449.000000
+Found unsolvable row 1510: 1.000000x1668 ± -1.000000x1786 ± (others?) = 275.000000
+Found unsolvable row 1511: 1.000000x1669 ± -1.000000x1787 ± (others?) = -470.000000
+Found unsolvable row 1512: 1.000000x1670 ± 14.000000x1750 ± (others?) = 465318.000000
+Found unsolvable row 1513: 1.000000x1671 ± 14.000000x1751 ± (others?) = 818869.000000
+Found unsolvable row 1518: 1.000000x1678 ± -0.500000x1680 ± (others?) = 6120.500000
+Found unsolvable row 1519: 1.000000x1679 ± -0.500000x1681 ± (others?) = 10189.500000
+Found unsolvable row 1522: 1.000000x1684 ± 2.000000x1748 ± (others?) = 57701.000000
+Found unsolvable row 1523: 1.000000x1685 ± 2.000000x1749 ± (others?) = 42870.000000
+Found unsolvable row 1530: 1.000000x1692 ± -1.000000x1752 ± (others?) = 14.000000
+Found unsolvable row 1531: 1.000000x1693 ± -1.000000x1753 ± (others?) = -145.000000
+Found unsolvable row 1540: 1.000000x1702 ± 1.000000x1704 ± (others?) = 23624.000000
+Found unsolvable row 1541: 1.000000x1703 ± 1.000000x1705 ± (others?) = 40784.000000
+Found unsolvable row 1544: 1.000000x1708 ± 1.000000x1718 ± (others?) = 930636.000000
+Found unsolvable row 1545: 1.000000x1709 ± 1.000000x1719 ± (others?) = 1637738.000000
+Found unsolvable row 1546: 1.000000x1710 ± 6.000000x1772 ± (others?) = 48482.000000
+Found unsolvable row 1547: 1.000000x1711 ± 6.000000x1773 ± (others?) = 77269.000000
+Found unsolvable row 1548: 1.000000x1712 ± -4.000000x1748 ± (others?) = 19135284.000000
+Found unsolvable row 1549: 1.000000x1713 ± -4.000000x1749 ± (others?) = 14111241.000000
+Found unsolvable row 1550: 1.000000x1714 ± 7.000000x1750 ± (others?) = 238929.000000
+Found unsolvable row 1551: 1.000000x1715 ± 7.000000x1751 ± (others?) = 419901.000000
+Found unsolvable row 1552: 1.000000x1716 ± -1.000000x1776 ± (others?) = 12.000000
+Found unsolvable row 1553: 1.000000x1717 ± -1.000000x1777 ± (others?) = -129.000000
+Found unsolvable row 1556: 1.000000x1722 ± -56.000000x1750 ± (others?) = -1660472.000000
+Found unsolvable row 1557: 1.000000x1723 ± -56.000000x1751 ± (others?) = -2920774.000000
+Found unsolvable row 1558: 1.000000x1726 ± 6.000000x1754 ± (others?) = 82458.000000
+Found unsolvable row 1559: 1.000000x1727 ± 6.000000x1755 ± (others?) = 147475.000000
+Found unsolvable row 1570: 1.000000x1744 ± -1.000000x1794 ± (others?) = -21.000000
+Found unsolvable row 1571: 1.000000x1745 ± -1.000000x1795 ± (others?) = 264.000000
+Found unsolvable row 1576: 8.000000x1750 ± 12.000000x1754 ± (others?) = 238972.000000
+Found unsolvable row 1577: 8.000000x1751 ± 12.000000x1755 ± (others?) = 420268.000000
+Found unsolvable row 1592: 4.000000x1772 ± -2.000000x1774 ± (others?) = 24106.000000
+Found unsolvable row 1593: 4.000000x1773 ± -2.000000x1775 ± (others?) = 38650.000000
+Found unsolvable row 1600: 1.000000x1788 ± 1.000000x1790 ± (others?) = 24630.000000
+Found unsolvable row 1601: 1.000000x1789 ± 1.000000x1791 ± (others?) = 42566.000000
+Found a few rows containing unsolvable variables: [1601; 1600; 1593; 1592; 1577; 1576; 1571; 1570; 1559; 1558; 1557; 1556; 1553; 1552; 1551; 1550; 1549; 1548; 1547; 1546; 1545; 1544; 1541; 1540; 1531; 1530; 1523; 1522; 1519; 1518; 1513; 1512; 1511; 1510; 1507; 1506; 1505; 1504; 1501; 1500; 1493; 1492; 1489; 1488; 1487; 1486; 1485; 1484; 1479; 1478; 1473; 1472; 1471; 1470; 1469; 1468; 1457; 1456; 1453; 1452; 1451; 1450; 1449; 1448; 1443; 1442; 1435; 1434; 1419; 1418; 1415; 1414; 1409; 1408; 1407; 1406; 1405; 1404; 1403; 1402; 1401; 1400; 1385; 1384; 1383; 1382; 1371; 1370; 1369; 1368; 1365; 1364; 1363; 1362; 1359; 1358; 1357; 1356; 1347; 1346; 1341; 1340; 1337; 1336; 1331; 1330; 1329; 1328; 1327; 1326; 1325; 1324; 1323; 1322; 1321; 1320; 1319; 1318; 1313; 1312; 1309; 1308; 1307; 1306; 1305; 1304; 1301; 1300; 1299; 1298; 1293; 1292; 1291; 1290; 1289; 1288; 1287; 1286; 1281; 1280; 1279; 1278; 1269; 1268; 1263; 1262; 1261; 1260; 1259; 1258; 1255; 1254; 1251; 1250; 1245; 1244; 1235; 1234; 1231; 1230; 1229; 1228; 1227; 1226; 1225; 1224; 1221; 1220; 1217; 1216; 1215; 1214; 1213; 1212; 1211; 1210; 1207; 1206; 1201; 1200; 1199; 1198; 1193; 1192; 1191; 1190; 1189; 1188; 1187; 1186; 1185; 1184; 1181; 1180; 1175; 1174; 1173; 1172; 1171; 1170; 1169; 1168; 1165; 1164; 1163; 1162; 1155; 1154; 1153; 1152; 1151; 1150; 1149; 1148; 1143; 1142; 1141; 1140; 1139; 1138; 1131; 1130; 1127; 1126; 1125; 1124; 1123; 1122; 1113; 1112; 1111; 1110; 1103; 1102; 1101; 1100; 1099; 1098; 1097; 1096; 1095; 1094; 1093; 1092; 1091; 1090; 1089; 1088; 1087; 1086; 1083; 1082; 1079; 1078; 1077; 1076; 1067; 1066; 1065; 1064; 1057; 1056; 1055; 1054; 1049; 1048; 1047; 1046; 1045; 1044; 1039; 1038; 1037; 1036; 1033; 1032; 1025; 1024; 1023; 1022; 1021; 1020; 1019; 1018; 1017; 1016; 1015; 1014; 1013; 1012; 1011; 1010; 1009; 1008; 1007; 1006; 1005; 1004; 1003; 1002; 995; 994; 993; 992; 987; 986; 983; 982; 981; 980; 979; 978; 975; 974; 971; 970; 963; 962; 961; 960; 959; 958; 957; 956; 955; 954; 953; 952; 951; 950; 949; 948; 941; 940; 939; 938; 937; 936; 935; 934; 929; 928; 927; 926; 923; 922; 921; 920; 917; 916; 913; 912; 911; 910; 901; 900; 897; 896; 895; 894; 889; 888; 887; 886; 885; 884; 879; 878; 865; 864; 861; 860; 859; 858; 857; 856; 855; 854; 853; 852; 847; 846; 845; 844; 843; 842; 841; 840; 839; 838; 835; 834; 833; 832; 825; 824; 823; 822; 819; 818; 817; 816; 815; 814; 813; 812; 805; 804; 801; 800; 799; 798; 797; 796; 795; 794; 789; 788; 787; 786; 777; 776; 773; 772; 771; 770; 761; 760; 759; 758; 757; 756; 747; 746; 745; 744; 741; 740; 739; 738; 731; 730; 729; 728; 721; 720; 711; 710; 709; 708; 707; 706; 703; 702; 699; 698; 695; 694; 693; 692; 691; 690; 689; 688; 687; 686; 683; 682; 681; 680; 679; 678; 677; 676; 675; 674; 673; 672; 671; 670; 667; 666; 665; 664; 661; 660; 659; 658; 657; 656; 647; 646; 645; 644; 643; 642; 641; 640; 637; 636; 635; 634; 633; 632; 631; 630; 629; 628; 623; 622; 621; 620; 613; 612; 611; 610; 609; 608; 605; 604; 601; 600; 599; 598; 597; 596; 595; 594; 591; 590; 589; 588; 581; 580; 579; 578; 577; 576; 569; 568; 565; 564; 563; 562; 557; 556; 547; 546; 545; 544; 535; 534; 533; 532; 531; 530; 529; 528; 527; 526; 525; 524; 523; 522; 515; 514; 513; 512; 511; 510; 509; 508; 503; 502; 499; 498; 495; 494; 493; 492; 491; 490; 489; 488; 487; 486; 485; 484; 481; 480; 475; 474; 467; 466; 465; 464; 463; 462; 461; 460; 459; 458; 457; 456; 453; 452; 447; 446; 445; 444; 443; 442; 439; 438; 433; 432; 431; 430; 429; 428; 427; 426; 425; 424; 423; 422; 413; 412; 403; 402; 401; 400; 399; 398; 397; 396; 395; 394; 391; 390; 389; 388; 383; 382; 375; 374; 369; 368; 367; 366; 365; 364; 363; 362; 361; 360; 359; 358; 357; 356; 355; 354; 349; 348; 341; 340; 339; 338; 331; 330; 329; 328; 327; 326; 325; 324; 323; 322; 321; 320; 313; 312; 311; 310; 307; 306; 305; 304; 295; 294; 291; 290; 289; 288; 287; 286; 285; 284; 283; 282; 281; 280; 279; 278; 277; 276; 275; 274; 273; 272; 271; 270; 269; 268; 267; 266; 265; 264; 263; 262; 261; 260; 251; 250; 249; 248; 247; 246; 245; 244; 237; 236; 235; 234; 231; 230; 229; 228; 219; 218; 217; 216; 215; 214; 213; 212; 211; 210; 209; 208; 207; 206; 205; 204; 193; 192; 187; 186; 177; 176; 175; 174; 173; 172; 169; 168; 167; 166; 161; 160; 159; 158; 157; 156; 153; 152; 151; 150; 149; 148; 145; 144; 143; 142; 139; 138; 137; 136; 133; 132; 131; 130; 127; 126; 125; 124; 123; 122; 119; 118; 117; 116; 109; 108; 107; 106; 103; 102; 93; 92; 91; 90; 89; 88; 85; 84; 81; 80; 79; 78; 77; 76; 75; 74; 73; 72; 69; 68; 67; 66; 65; 64; 61; 60; 57; 56; 55; 54; 53; 52; 41; 40; 39; 38; 35; 34; 25; 24; 23; 22; 7; 6]
+
+Day  7: finished in 145.290ms, with result = 149791, 259446

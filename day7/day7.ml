@@ -1,144 +1,158 @@
 open Extensions
 
 type equation =
+  | At of string * float * float
   | Relative of string * string * float * float
   | Between of string * (string * string)
 
 let parse_line line =
   let parse_at line =
-    Scanf.sscanf_opt line "%s is at %f,%f" (fun name x y ->
-        Either.Left (name, (x, y)))
+    Scanf.sscanf_opt line "%s is at %f,%f" (fun name x y -> At (name, x, y))
   in
   let parse_rel line =
     Scanf.sscanf_opt line "%s is %f,%f from %s" (fun name x y rel ->
-        Either.Right (Relative (name, rel, x, y)))
+        Relative (name, rel, x, y))
   in
   let parse_tween line =
     Scanf.sscanf_opt line "%s is between %s and %s" (fun name l r ->
-        Either.Right (Between (name, (l, r))))
+        Between (name, (l, r)))
   in
   let parsers = [ parse_at; parse_rel; parse_tween ] in
   Option.get @@ List.find_map (fun f -> f line) parsers
 
 let pp_eq fmt = function
+  | At (name, x, y) -> Format.fprintf fmt "%s is at %f,%f" name x y
   | Relative (name, friend, dx, dy) ->
-      Format.fprintf fmt "%s = %s ± (%f, %f)" name friend dx dy
-  | Between (name, (l, r)) -> Format.fprintf fmt "%s = (%s + %s) / 2" name l r
+      Format.fprintf fmt "%s is %f,%f from %s" name dx dy friend
+  | Between (name, (l, r)) ->
+      Format.fprintf fmt "%s is between %s and %s" name l r
 
 module EqSet = Set.Make (struct
   type t = equation
 
   let compare l r =
     match (l, r) with
+    | At _, (Relative _ | Between _) -> -1
+    | (Relative _ | Between _), At _ -> 1
     | Relative _, Between _ -> -1
     | Between _, Relative _ -> 1
-    | Relative _, Relative _ | Between _, Between _ -> Repr.compare l r
+    | At _, At _ | Relative _, Relative _ | Between _, Between _ ->
+        Repr.compare l r
 end)
 
 let parse_all lines =
-  Seq.fold_left
-    (fun (map, set) line ->
-      match parse_line line with
-      | Either.Left (name, (x, y)) -> (StringMap.add name (x, y) map, set)
-      | Either.Right eq -> (map, EqSet.add eq set))
-    (StringMap.empty, EqSet.empty)
-    lines
-
-let between (lx, ly) (rx, ry) = ((lx + rx) / 2, (ly + ry) / 2)
-
-let clique_of target eqs =
-  let find_refs target =
-    EqSet.fold
-      (fun eq (seen, eqs) ->
+  let nb_vars, nb_eqs, indices, eqs =
+    Seq.fold_left
+      (fun (nb_vars, nb_eqs, indices, eqs) line ->
+        let eq = parse_line line in
+        let nb_eqs = nb_eqs + 1 in
+        let eqs = EqSet.add eq eqs in
         match eq with
-        | Relative (from_, to_, _, _) ->
-            if from_ = target || to_ = target then
-              (StringSet.add from_ (StringSet.add to_ seen), EqSet.add eq eqs)
-            else (seen, eqs)
-        | Between (from_, (l, r)) ->
-            if from_ = target || l = target || r = target then
-              ( StringSet.add from_ (StringSet.add l (StringSet.add r seen)),
-                EqSet.add eq eqs )
-            else (seen, eqs))
-      eqs
-      (StringSet.empty, EqSet.empty)
+        | At (name, _, _) ->
+            begin match StringMap.find_opt name indices with
+            | None ->
+                (nb_vars + 1, nb_eqs, StringMap.add name nb_vars indices, eqs)
+            | Some _ -> (nb_vars, nb_eqs, indices, eqs)
+            end
+        | Relative (name, friend, _, _) -> begin
+            let nb_vars, indices =
+              match StringMap.find_opt name indices with
+              | None -> (nb_vars + 1, StringMap.add name nb_vars indices)
+              | Some _ -> (nb_vars, indices)
+            in
+            let nb_vars, indices =
+              match StringMap.find_opt friend indices with
+              | None -> (nb_vars + 1, StringMap.add friend nb_vars indices)
+              | Some _ -> (nb_vars, indices)
+            in
+            (nb_vars, nb_eqs, indices, eqs)
+          end
+        | Between (name, (l, r)) -> begin
+            let nb_vars, indices =
+              match StringMap.find_opt name indices with
+              | None -> (nb_vars + 1, StringMap.add name nb_vars indices)
+              | Some _ -> (nb_vars, indices)
+            in
+            let nb_vars, indices =
+              match StringMap.find_opt l indices with
+              | None -> (nb_vars + 1, StringMap.add l nb_vars indices)
+              | Some _ -> (nb_vars, indices)
+            in
+            let nb_vars, indices =
+              match StringMap.find_opt r indices with
+              | None -> (nb_vars + 1, StringMap.add r nb_vars indices)
+              | Some _ -> (nb_vars, indices)
+            in
+            (nb_vars, nb_eqs, indices, eqs)
+          end)
+      (0, 0, StringMap.empty, EqSet.empty)
+      lines
   in
-  let rec aux eqs seen = function
-    | [] -> (seen, eqs)
-    | t :: ts ->
-        let t_neighs, t_eqs = find_refs t in
-        let new_neighs = StringSet.diff t_neighs seen in
-        aux (EqSet.union eqs t_eqs)
-          (StringSet.union seen new_neighs)
-          (ts @ StringSet.elements new_neighs)
-  in
-  aux EqSet.empty (StringSet.singleton target) [ target ]
+  (nb_vars, nb_eqs, indices, eqs)
 
-let to_matrix target map eqs =
-  let neighs, clique = clique_of target eqs in
-  let vars_indexed =
-    StringSet.to_seq neighs
-    |> Seq.mapi (fun i name -> (name, i))
-    |> StringMap.of_seq
-  in
-  let filtered_map =
-    StringMap.filter (fun name _ -> StringSet.mem name neighs) map
-  in
-  Printf.printf "Before shrinking, we had %d knowns and %d equations.\n"
-    (StringMap.cardinal map) (EqSet.cardinal eqs);
-  Printf.printf "After shrinking, we have %d knowns and %d equations.\n"
-    (StringMap.cardinal filtered_map)
-    (EqSet.cardinal clique);
-  let nb_variables = StringSet.cardinal neighs in
-  Printf.printf "Number of useful variables: %d\n%!" nb_variables;
-  let width = (nb_variables * 2) + 1 in
-  let height = (EqSet.cardinal eqs + StringMap.cardinal filtered_map) * 2 in
+let to_matrix ~nb_vars ~nb_eqs indices eqs =
+  let width = (nb_vars * 2) + 1 in
+  let height = nb_eqs * 2 in
   let matrix = Array.make_matrix width height 0.0 in
-  let index_of name = StringMap.find name vars_indexed * 2 in
-  let rec pop_eqs y eqs =
+  let index_of name =
+    let i = StringMap.find name indices in
+    (i * 2, (i * 2) + 1)
+  in
+  let rec populate y eqs =
     match eqs () with
     | Seq.Nil -> ()
     | Seq.Cons (eq, rest) ->
         begin match eq with
-        | Relative (name, from, dx, dy) ->
-            let index = index_of name in
-            let from_index = index_of from in
-            (* Ax = Bx + dx -> Ax - Bx = dx *)
-            matrix.(index).(y) <- 1.0;
-            matrix.(from_index).(y) <- -1.0;
+        | At (name, at_x, at_y) ->
+            let nx, ny = index_of name in
+            (* Nx = at_y *)
+            matrix.(nx).(y) <- 1.0;
+            matrix.(width - 1).(y) <- at_x;
+            (* Ny = at_y *)
+            matrix.(ny).(y + 1) <- 1.0;
+            matrix.(width - 1).(y + 1) <- at_y
+        | Relative (name, friend, dx, dy) ->
+            let nx, ny = index_of name in
+            let fx, fy = index_of friend in
+            (* Nx = Fx + dx -> Nx - Fx = dx *)
+            matrix.(nx).(y) <- 1.0;
+            matrix.(fx).(y) <- -1.0;
             matrix.(width - 1).(y) <- dx;
-            (* Ay = By + dy -> Ay - By = dy *)
-            matrix.(index + 1).(y + 1) <- 1.0;
-            matrix.(from_index + 1).(y + 1) <- -1.0;
+            (* Ny = Fy + dy -> Ny - Fy = dy *)
+            matrix.(ny).(y + 1) <- 1.0;
+            matrix.(fy).(y + 1) <- -1.0;
             matrix.(width - 1).(y + 1) <- dy
         | Between (name, (l, r)) ->
-            let index = index_of name in
-            let l_index = index_of l and r_index = index_of r in
-            (* Ax = (Lx + Rx) / 2 -> Ax - Lx/2 - Rx/2 = 0 *)
-            matrix.(index).(y) <- 1.0;
-            matrix.(l_index).(y) <- -0.5;
-            matrix.(r_index).(y) <- -0.5;
-            (* Ay = (Ly + Ry) / 2 -> Ay - Ly/2 - Ry/2 = 0 *)
-            matrix.(index + 1).(y) <- 1.0;
-            matrix.(l_index + 1).(y) <- -0.5;
-            matrix.(r_index + 1).(y) <- -0.5
+            let nx, ny = index_of name in
+            let lx, ly = index_of l and rx, ry = index_of r in
+            (* Nx = (Lx + Rx) / 2 -> Nx - Lx/2 - Rx/2 = 0 *)
+            matrix.(nx).(y) <- 1.0;
+            matrix.(lx).(y) <- -0.5;
+            matrix.(rx).(y) <- -0.5;
+            (* Ny = (Ly + Ry) / 2 -> Ny - Ly/2 - Ry/2 = 0 *)
+            matrix.(ny).(y + 1) <- 1.0;
+            matrix.(ly).(y + 1) <- -0.5;
+            matrix.(ry).(y + 1) <- -0.5
         end;
-        pop_eqs (y + 2) rest
+        populate (y + 2) rest
   in
-  let rec pop_knowns y knowns =
-    match knowns () with
-    | Seq.Nil -> ()
-    | Seq.Cons ((name, (nx, ny)), rest) ->
-        let index = index_of name in
-        matrix.(index).(y) <- 1.0;
-        matrix.(width - 1).(y) <- nx;
-        matrix.(index + 1).(y + 1) <- 1.0;
-        matrix.(width - 1).(y + 1) <- ny;
-        pop_knowns (y + 2) rest
-  in
-  pop_eqs 0 (EqSet.to_seq eqs);
-  pop_knowns (EqSet.cardinal eqs * 2) (StringMap.to_seq filtered_map);
-  (index_of target, matrix)
+  populate 0 (EqSet.to_seq eqs);
+  matrix
+
+let pp_grid matrix =
+  let width = Array.length matrix and height = Array.length matrix.(0) in
+  for y = 0 to height - 1 do
+    Printf.printf "% 5.3f" matrix.(0).(y);
+    for x = 1 to width - 1 do
+      Printf.printf ", % 5.3f" matrix.(x).(y)
+    done;
+    Printf.printf "\n"
+  done
+
+let is_zero f = Float.abs f <= Float.epsilon
+let is_non_zero f = Float.abs f > Float.epsilon
+let is_one f = Float.abs (1.0 -. f) <= Float.epsilon
+let is_non_one f = Float.abs (1.0 -. f) > Float.epsilon
 
 let solve matrix =
   let width = Array.length matrix and height = Array.length matrix.(0) in
@@ -159,33 +173,33 @@ let solve matrix =
       matrix.(x).(dst) <- matrix.(x).(dst) +. (matrix.(x).(src) *. factor)
     done
   in
-  let rec find_pivot x y =
+  let rec find_pivot_y x y =
     if y = height then None
-    else if matrix.(x).(y) <> 0.0 then Some y
-    else find_pivot x (y + 1)
+    else if is_non_zero matrix.(x).(y) then Some y
+    else find_pivot_y x (y + 1)
   in
   let eliminate pivot_x pivot_y =
     let pivot_value = matrix.(pivot_x).(pivot_y) in
     for y = pivot_y + 1 to height - 1 do
-      match matrix.(pivot_x).(y) with
-      | 0.0 -> ()
-      | f -> add_scaled_row pivot_y (f /. pivot_value *. -1.0) y
+      let f = matrix.(pivot_x).(y) in
+      if is_non_zero f then
+        add_scaled_row pivot_y (-1.0 *. (f /. pivot_value)) y
     done
   in
-  let rec forward_elim x y_so_far =
+  let rec forward_elim x y =
     if x = width - 1 then ()
     else
-      (* Find pivot: first row [>= y_so_far] that has x set to non-zero. *)
-      match find_pivot x y_so_far with
-      | None -> forward_elim (x + 1) y_so_far
+      (* Find pivot: first row [>= y] that has x set to non-zero. *)
+      match find_pivot_y x y with
+      | None -> forward_elim (x + 1) y
       | Some pivot_y ->
-          swap y_so_far pivot_y;
-          eliminate x pivot_y;
-          forward_elim (x + 1) (y_so_far + 1)
+          swap y pivot_y;
+          eliminate x y;
+          forward_elim (x + 1) (y + 1)
   in
   let rec find_leading_entry x y =
     if x = width - 1 then None
-    else if matrix.(x).(y) <> 0.0 then Some x
+    else if is_non_zero matrix.(x).(y) then Some x
     else find_leading_entry (x + 1) y
   in
   let back_elim lead_x lead_y =
@@ -201,34 +215,41 @@ let solve matrix =
       | None -> back_subst (y - 1)
       | Some lead_x ->
           let lead_value = matrix.(lead_x).(y) in
-          if lead_value <> 1.0 then mult_by y (1.0 /. lead_value);
+          if is_non_one lead_value then mult_by y (1.0 /. lead_value);
           back_elim lead_x y;
           back_subst (y - 1)
   in
   forward_elim 0 0;
-  back_subst (height - 1)
+  back_subst (height - 1);
+  ()
 
-let value_of_solved target matrix =
+let value_of_solved matrix =
   let width = Array.length matrix and height = Array.length matrix.(0) in
-  let rec aux y =
-    if y = height then failwith "Couldn't find a row with target non-zero";
-    match matrix.(target).(y) with
-    | 0.0 -> aux (y + 1)
-    | 1.0 ->
-        assert (matrix.(target + 1).(y + 1) = 1.0);
-        (matrix.(width - 1).(y), matrix.(width - 1).(y + 1))
-    | f -> failwith (Printf.sprintf "Found non-one value %f" f)
+  let rec find y =
+    if y = 0 then failwith "Couldn't find a pair of rows with solutions";
+    let vy = matrix.(width - 2).(y) in
+    if is_zero vy then find (y - 1)
+    else
+      let v1 = matrix.(width - 1).(y - 1) in
+      let v2 = matrix.(width - 1).(y) in
+      (v1, v2)
   in
-  aux 0
-
-let print_map map = StringMap.pp Format.std_formatter map
+  find (height - 1)
 
 let day _display _pool input_buffer =
-  let knowns, eqs = parse_all (Eio.Buf_read.lines input_buffer) in
-  let target = if EqSet.cardinal eqs < 10 then "SHOVEL" else "X" in
-  let target_index, matrix = to_matrix target knowns eqs in
-  Printf.printf "wow big matrix: %d x %d\n" (Array.length matrix)
-    (Array.length matrix.(0));
+  let nb_vars, nb_eqs, indices, eqs =
+    parse_all (Eio.Buf_read.lines input_buffer)
+  in
+  let target = if nb_eqs < 10 then "SHOVEL" else "X" in
+  let indices =
+    let tmp_name, tmp_idx =
+      StringMap.filter (fun _ v -> v = nb_vars - 1) indices |> StringMap.choose
+    in
+    let target_idx = StringMap.find target indices in
+    StringMap.add tmp_name target_idx (StringMap.add target tmp_idx indices)
+  in
+  let matrix = to_matrix ~nb_vars ~nb_eqs indices eqs in
   solve matrix;
-  let x, y = value_of_solved target_index matrix in
-  Printf.sprintf "%f, %f" x y
+  let xf, yf = value_of_solved matrix in
+  let x, y = (int_of_float xf, int_of_float yf) in
+  Printf.sprintf "%d,%d" x y
