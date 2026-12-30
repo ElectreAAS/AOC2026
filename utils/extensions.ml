@@ -127,11 +127,29 @@ module StringSet = Set.Make (struct
   let compare = String.compare
 end)
 
-module IntMap = Map.Make (struct
-  type t = int
+module IntMap = struct
+  include Map.Make (struct
+    type t = int
 
-  let compare = Int.compare
-end)
+    let compare = Int.compare
+  end)
+
+  let pp fmt printer t =
+    match cardinal t with
+    | 0 -> Format.fprintf fmt "{}"
+    | 1 ->
+        let k, v = choose t in
+        Format.fprintf fmt "{%d: %a}" k printer v
+    | _ ->
+        Format.fprintf fmt "{";
+        let fk, _ = min_binding t in
+        iter
+          (fun k v ->
+            if k = fk then Format.fprintf fmt "%d: %a" k printer v
+            else Format.fprintf fmt "; %d: %a" k printer v)
+          t;
+        Format.fprintf fmt "}"
+end
 
 module StringMap = struct
   include Map.Make (struct
